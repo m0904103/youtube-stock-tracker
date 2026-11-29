@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-11-28 11:39:03",
+    "last_updated": "2026-11-29 10:44:44",
     "derivatives": {
         "date": "2026-11-27",
         "dix": {
@@ -33,7 +33,7 @@
             "status": "資金高度集中於實質AI數據中心營收爆發股 (TSM ADR溢價 +6.9%)"
         },
         "gex": {
-            "value": 3.4,
+            "value": 3.26,
             "status": "正Gamma緩衝護盤 (Dealer Long Gamma)",
             "color": "#2ecc71"
         }
