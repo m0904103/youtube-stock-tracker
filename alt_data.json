@@ -1,104 +1,97 @@
 {
-    "last_updated": "2026-11-30 16:53:54",
+    "last_updated": "2026-11-30 19:31:54",
     "derivatives": {
         "date": "2026-11-27",
         "dix": {
             "value": 42.5,
-            "status": "中性換手 (Neutral)",
+            "status": "中性換手觀望 (Neutral)",
             "color": "#f39c12"
         },
         "tail_risk": {
             "skew": 145.9,
-            "vix": 23.3,
-            "status": "VIX 高位震盪・機構重兵避險",
-            "color": "#e74c3c"
+            "vix": 23.48,
+            "status": "VIX 警戒震盪・慎防二次探底",
+            "color": "#f39c12"
         },
         "liquidity_levels": {
             "current_spx": 7297.49,
             "gamma_flip": 7603,
             "cta_sell_trigger": 7354,
-            "status": "回測 Gamma 翻轉支撐區・嚴控槓桿",
-            "color": "#f39c12"
+            "status": "跌破季線 (7603) 與 CTA 長線觸發線 (7354)・系統性防守警戒",
+            "color": "#e74c3c"
         },
         "sector_rotation": {
             "outflows": [
-                "高負債純題材股",
-                "傳統PC與消費電子"
+                "高本益比 AI 算力股",
+                "高負債與高關稅曝險股"
             ],
             "inflows": [
-                "AI算力基建 (NVDA/AMD/TSM)",
-                "高速網通與液冷 (ANET/VRT/SMCI)",
-                "核能與AI電力長約 (PNW/CEG)"
+                "超短美債現金盾 (SGOV)",
+                "防禦型產險/醫療 (PGR/LLY)",
+                "低波動價值股"
             ],
-            "status": "資金高度集中於實質AI數據中心營收爆發股 (TSM ADR溢價 +2.0%)"
+            "status": "空頭防禦輪動：美債10Y 4.94% 壓抑估值，資金轉進 SGOV 短債與高現金流防禦股"
         },
         "gex": {
             "value": 3.26,
-            "status": "正Gamma緩衝護盤 (Dealer Long Gamma)",
-            "color": "#2ecc71"
+            "status": "正Gamma緩衝（但仍須尊重均線趨勢）",
+            "color": "#f39c12"
         }
     },
     "nlp_sentiment": {
         "retail_forums": [
             {
                 "name": "PTT Stock (台股)",
-                "score": 68,
-                "label": "錯殺後強彈預期 | TSM ADR溢價 +2.0% 護體",
-                "color": "#2ecc71"
+                "score": 38,
+                "label": "季線下防守觀望 | 大盤距季線 -8.7%、2330 距季線 -3.8%",
+                "color": "#e74c3c"
             },
             {
                 "name": "Reddit r/stocks (美股)",
-                "score": 64,
-                "label": "AI算力財報狂熱 (AMD/ANET超預期, VIX=23.3)",
-                "color": "#2ecc71"
+                "score": 40,
+                "label": "高波動多空拉鋸 | VIX=23.48、10Y美債=4.94%，慎防空頭反彈追高",
+                "color": "#f39c12"
             },
             {
-                "name": "Xueqiu (中概與港股)",
-                "score": 52,
-                "label": "南向資金單日狂買234億港元抄底ETF",
-                "color": "#f39c12"
+                "name": "機構宏觀防線",
+                "score": 32,
+                "label": "SGOV (100.71) 現金盾優先，待均線翻多再擴大曝險",
+                "color": "#e74c3c"
             }
         ],
         "macro_confidence": {
-            "score": 66,
-            "label": "上游算力基建業績兌現 vs 科技巨頭發債擴張資本支出"
+            "score": 35,
+            "label": "防守優先：美債10Y 4.94% ＋ VIX 23.48，嚴守高現金與均線紀律"
         }
     },
     "alt_fundamentals": [
         {
-            "ticker": "AMD / NVDA",
-            "sector": "AI 數據中心算力",
-            "signal": "CSP 資本支出與伺服器出貨追蹤",
+            "ticker": "SGOV / 美元現金盾",
+            "sector": "無風險短債防禦",
+            "signal": "美債 10Y 殖利率 4.94% 高利率環境",
             "probability": "極高",
-            "description": "AMD Q3 數據中心營收暴增 +97%、預估2027年伺服器營收翻倍；NVDA 現價 150.49 美元穩守 200MA (202.68) 生命線。"
+            "description": "SGOV 現價 100.71 美元，本金波動極低且穩領美元短債息，為空頭與高波動時期最強現金停泊防線。"
+        },
+        {
+            "ticker": "NVDA / AI 算力",
+            "sector": "AI 數據中心算力",
+            "signal": "200日年線與 Zero-Gamma 趨勢監控",
+            "probability": "警戒觀望",
+            "description": "NVDA 現價 150.49 美元已跌破 200MA (202.68，乖離 -25.7%)，屬空方控盤禁區，未站回均線前嚴禁左側接刀；Zero-Gamma 參考位 199.09 美元。"
         },
         {
             "ticker": "TSM / 2330.TW",
-            "sector": "先進製程與電力長約",
-            "signal": "亞利桑那州 25 年 1.88GW 供電協議 & ADR 溢價",
-            "probability": "極高",
-            "description": "台積電鎖定美國廠25年1.88GW龐大電力供應，ADR (353.34美元) 較台股現貨 (2280.0元) 溢價高達 +2.0%，外資回補動能強勁。"
+            "sector": "先進製程權值核心",
+            "signal": "ADR 溢價 (+2.0%) 與季線位置檢核",
+            "probability": "等待站回季線",
+            "description": "TSM ADR (353.34 美元，距季線 -15.5%) 與台股 2330 (2280.0 元，距季線 -3.8%) 仍處季線下方整理，短線反彈以壓力視之；ADR 折溢價目前為 +2.0%（匯率 32.92）。"
         },
         {
-            "ticker": "ANET / SMCI",
-            "sector": "AI 網通與液冷伺服器",
-            "signal": "Panjiva 海關提單與企業財測上調",
+            "ticker": "PGR / LLY",
+            "sector": "高利率受惠產險 & 生技防禦",
+            "signal": "空頭格局相對強度 (RS) 防禦篩選",
             "probability": "高",
-            "description": "Arista Q3 營收年增 +58.5% 創上市最高增速；SMCI 上調全年營收展望至 720~820 億美元，證實 AI 機櫃交貨加速。"
-        },
-        {
-            "ticker": "META / ORCL",
-            "sector": "雲端巨頭融資動能",
-            "signal": "機構債券認購訂單簿 (Orderbook)",
-            "probability": "高",
-            "description": "Meta 150億美元公司債獲高達 580 億美元（近4倍）機構超額認購，未來三年科技巨頭 4.5 兆美元 AI 基建資金彈藥充沛。"
-        },
-        {
-            "ticker": "SPCX / RKLB",
-            "sector": "太空軍工與低軌衛星",
-            "signal": "美國太空軍發射排程與 AWS-4 頻譜",
-            "probability": "高",
-            "description": "SpaceX 鎖定 11/12 范登堡太空軍 USSF-317 任務並推進地面行動通訊網路，商業航太與國防訂單雙輪驅動。"
+            "description": "在殺估值與高利率環境下，具備實質自由現金流與定價權的防禦型龍頭抗震度明顯優於高本益比科技股。"
         }
     ]
 }

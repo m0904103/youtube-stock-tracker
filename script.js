@@ -8,14 +8,14 @@ const usInfluencersData = [
         "tier": "Alpha",
         "brierScore": "0.075",
         "ece": "1%",
-        "viewpoint": "【2026.11.30 最新】暗池 DIX 達 42.5%、GEX 為 3.26B 美元；NVDA 現價 150.49 美元精準守住 200 日年線 (202.68)，隨 AMD 財報超預期與選舉不確定性落地，造市商回補看漲期權 Gamma 助推晶片股反彈。",
+        "viewpoint": "【2026.11.30 即時數據校準】暗池 DIX 為 42.5%、GEX 為 3.26B 美元；⚠️ NVDA 現價 150.49 美元已跌破 200 日年線 (202.68，乖離 -25.7%) 且遠低於 Zero-Gamma (199.09)，上方層層套牢皆為壓力，反彈勿誤判為鐵底。",
         "stocks": [
             "NVDA",
-            "AMD",
-            "QQQ"
+            "QQQ",
+            "SGOV"
         ],
-        "entryPoint": "NVDA 守穩年線 202.68 美元為機構鐵底，突破 Zero-Gamma 199.09 美元確認右側強勢。",
-        "instMatch": 5
+        "entryPoint": "🛑 破年線防呆：NVDA 未重新站回 Zero-Gamma (199.09) 與 200MA (202.68) 前嚴禁追高，僅列觀察。",
+        "instMatch": 2
     },
     {
         "name": "Cem Karsan (Kai Volatility)",
@@ -25,32 +25,14 @@ const usInfluencersData = [
         "tier": "Alpha",
         "brierScore": "0.088",
         "ece": "2%",
-        "viewpoint": "【2026.11.30 最新】VIX 指數維持於 23.3、SKEW 達 145.9；事件風險（選舉與科技巨頭財報）過後，隱含波動率 (IV) 快速回落將觸發強勁的 Vanna 與 Charm 正向買盤回補，有利標普與納指延續修復行情。",
+        "viewpoint": "【2026.11.30 即時數據校準】⚠️ VIX 高居 23.48（高波動警戒區）、SKEW 達 145.9；在高波動與高利率 (4.94%) 環境下，短線反彈多屬空頭回補與波動交易，VIX 未明確壓回 20 以下前切勿追價。",
         "stocks": [
-            "SPX",
+            "SGOV",
             "VIX",
-            "NVDA"
+            "SPX"
         ],
-        "entryPoint": "事件落地後 IV Crush 啟動做市商買盤，順勢持有核心算力龍頭。",
-        "instMatch": 5
-    },
-    {
-        "name": "Dylan Patel (SemiAnalysis)",
-        "avatar": "https://ui-avatars.com/api/?name=DP&background=00ffcc&color=000",
-        "market": "US",
-        "type": "Semiconductor",
-        "tier": "Alpha",
-        "brierScore": "0.150",
-        "ece": "2%",
-        "viewpoint": "【2026.11.30 最新】AMD Q3 數據中心營收暴增 97% 且預告 2027 伺服器營收翻倍，加上台積電於亞利桑那簽下 25 年 1.88GW 電力長約、Meta 發債獲 580 億美元認購，證實上游晶片與網通（NVDA/TSM/AMD/ANET）訂單能見度直達 2027 年。",
-        "stocks": [
-            "NVDA",
-            "TSM",
-            "AMD",
-            "ANET"
-        ],
-        "entryPoint": "聚焦賣鏟子的上游晶圓代工與算力霸主（TSM 現價 353.34、NVDA 150.49），回測年線即為機構長線買點。",
-        "instMatch": 5
+        "entryPoint": "VIX 仍在 20 以上高壓區，保留 55%~70% 現金/短債防禦，靜待波動率真正降溫。",
+        "instMatch": 2
     },
     {
         "name": "Charlie McElligott (Nomura)",
@@ -60,13 +42,30 @@ const usInfluencersData = [
         "tier": "Alpha",
         "brierScore": "0.180",
         "ece": "3%",
-        "viewpoint": "【2026.11.30 最新】標普 SPX (7297.49) 守住 CTA 長線多空觸發線 (7354)，前期洗盤已清理過度擁擠的短線槓桿部位；隨費半指數強彈 3%，量化趨勢基金重新轉為淨買入。",
+        "viewpoint": "【2026.11.30 即時數據校準】⚠️ 標普 SPX (7297.49) 目前低於季線 (7603，-4.0%) 且跌破 CTA 長線觸發線 (7354，-0.8%)，趨勢量化基金轉向系統性減碼防守。",
         "stocks": [
+            "SGOV",
             "SPX",
-            "SOXX",
-            "NVDA"
+            "GLD"
         ],
-        "entryPoint": "以 SPX 7354 與季線為多空分水嶺，嚴禁高倍槓桿，採現股波段配置。",
+        "entryPoint": "🛑 CTA 警戒：SPX 未收復 7354 與季線 7603 前，嚴禁高槓桿與追高，維持高現金水位。",
+        "instMatch": 2
+    },
+    {
+        "name": "Howard Marks (Oaktree)",
+        "avatar": "https://ui-avatars.com/api/?name=HM&background=34495e&color=fff",
+        "market": "US",
+        "type": "Credit / Cycle",
+        "tier": "Alpha",
+        "brierScore": "0.160",
+        "ece": "3%",
+        "viewpoint": "【2026.11.30 即時數據校準】美債 10 年期殖利率高居 4.94%，無風險短債 (SGOV 100.71) 即可提供具吸引力的防禦收益；在信用利差與估值重新定價期，核心原則仍是「零槓桿、保本優先，絕不在黎明前因槓桿倒下」。",
+        "stocks": [
+            "SGOV",
+            "PGR",
+            "LLY"
+        ],
+        "entryPoint": "堅持零槓桿現股＋SGOV 超短債現金盾配置，確保任何回檔都有充足容錯率。",
         "instMatch": 5
     },
     {
@@ -77,83 +76,81 @@ const usInfluencersData = [
         "tier": "Alpha",
         "brierScore": "0.145",
         "ece": "2%",
-        "viewpoint": "【2026.11.30 最新】大型科技股舉債擴張 AI 資本支出推升長債殖利率溢價，選股必須嚴格區分「燒錢買算力的下游」與「具備自由現金流與定價權的上游（TSM、AMZN AWS、NVDA）」。",
+        "viewpoint": "【2026.11.30 即時數據校準】美債 10 年殖利率 4.94% 壓抑高估值科技股本益比，大資金正從「高資本支出燒錢股」輪動至「高自由現金流、具定價權與防禦屬性」標的；紀律上永遠先保本、等趨勢明朗再重押。",
         "stocks": [
-            "TSM",
-            "AMZN",
-            "NVDA"
+            "SGOV",
+            "LLY",
+            "PGR"
         ],
-        "entryPoint": "持有高自由現金流與電力/算力壟斷護城河企業，保留充足現金彈性。",
+        "entryPoint": "空頭／高利率期先守美元短債與防禦龍頭，科技權值待站回季線再切入。",
         "instMatch": 5
     },
     {
-        "name": "Howard Marks (Oaktree)",
-        "avatar": "https://ui-avatars.com/api/?name=HM&background=34495e&color=fff",
+        "name": "Dylan Patel (SemiAnalysis)",
+        "avatar": "https://ui-avatars.com/api/?name=DP&background=00ffcc&color=000",
         "market": "US",
-        "type": "Credit / Cycle",
+        "type": "Semiconductor",
         "tier": "Alpha",
-        "brierScore": "0.160",
-        "ece": "3%",
-        "viewpoint": "【2026.11.30 最新】Meta 高評級美元債獲 580 億美元超額認購但利差走闊，顯示信貸市場資金充沛但風險定價趨嚴；提醒投資人「永遠不要因為使用槓桿而在黎明前倒下」。",
+        "brierScore": "0.150",
+        "ece": "2%",
+        "viewpoint": "【2026.11.30 即時數據校準】長期 AI 算力與先進製程基本面具結構性需求，但短線股價反映估值修正（TSM 現價 353.34 距季線 -15.5%、NVDA 現價 150.49 距年線 -25.7%）；基本面研究與技術面進場必須分開執行。",
         "stocks": [
-            "HYG",
-            "SPY",
-            "AMZN"
+            "TSM",
+            "NVDA",
+            "AMD"
         ],
-        "entryPoint": "堅持零槓桿或低槓桿現股配置，以高現金部位確保波段容錯率。",
-        "instMatch": 5
+        "entryPoint": "⚠️ 估值修正期：TSM (353.34) / NVDA (150.49) 均處均線下方，右側交易必須等站回 60MA/200MA 再動手。",
+        "instMatch": 2
     },
     {
         "name": "Tom Lee (Fundstrat)",
         "avatar": "https://ui-avatars.com/api/?name=TL&background=2ecc71&color=fff",
         "market": "US",
-        "type": "Macro Bull",
+        "type": "Macro Bull (賣方偏多派)",
         "tier": "Core",
         "brierScore": "0.220",
         "ece": "5%",
-        "viewpoint": "【2026.11.30 最新】美股三大指數止步連跌、費半大漲 3%，加上 JOLTS 職位空缺回暖且裁員創一年新低，企業獲利（AMD、ANET、SMCI 全面超預期）將驅動年底傳統旺季行情。",
+        "viewpoint": "【2026.11.30 賣方多頭觀點】仍維持結構性偏多立場，押注企業獲利韌性與季節性反彈動能。 ⚠️【系統風險提醒】目前 SPX (7297.49) 低於季線 (7603) 且 VIX 達 23.48，賣方喊買在空頭格局常屬「跌深反彈」，慎防二次探底！",
         "stocks": [
-            "NVDA",
-            "AMD",
             "SPY",
-            "IWM"
+            "IWM",
+            "NVDA"
         ],
-        "entryPoint": "把握財報季與選舉落地後的右側轉強訊號，分批布局 AI 與羅素 2000。",
-        "instMatch": 4
+        "entryPoint": "僅作多頭情緒參考；在雙師體系下，未站回 60MA 與 AVWAP 前絕不跟單抄底。",
+        "instMatch": 1
     },
     {
         "name": "Jim Cramer",
         "avatar": "https://ui-avatars.com/api/?name=JC&background=e74c3c&color=fff",
         "market": "US",
-        "type": "Retail Sentiment",
+        "type": "Retail Sentiment (反指標)",
         "tier": "Inverse",
         "brierScore": "0.410",
         "ece": "12%",
-        "viewpoint": "【2026.11.30 最新】市場對 AI 資本支出回報率的擔憂在 AMD 與 Arista 亮眼財報後大幅緩解，資金重新追捧算力硬體與雲端龍頭。",
+        "viewpoint": "【2026.11.30 散戶情緒監控】媒體熱點仍高度聚焦 AI 晶片與科技巨頭短線消息面波動。 ⚠️【反指標警戒】目前大盤處於高波動空頭警戒區 (VIX 23.48)，切忌因節目喊買而盲目追反彈。",
         "stocks": [
             "NVDA",
             "AMD",
             "AMZN"
         ],
-        "entryPoint": "切勿在盤後暴漲時盲目追高，等待拉回均線支撐再行分批布局。",
+        "entryPoint": "反向指標參考：大漲不追高、跌破季線絕不接飛刀。",
         "instMatch": 1
     },
     {
         "name": "Cathie Wood (ARK Invest)",
         "avatar": "https://ui-avatars.com/api/?name=CW&background=9b59b6&color=fff",
         "market": "US",
-        "type": "Disruptive Tech",
+        "type": "Disruptive Tech (高波動反指標)",
         "tier": "Inverse",
         "brierScore": "0.380",
         "ece": "11%",
-        "viewpoint": "【2026.11.30 最新】SpaceX 推進地面行動通訊網路與太空軍發射任務，結合特斯拉實體 AI 與自駕生態，太空經濟與代理型 AI 將迎來指數級成長。",
+        "viewpoint": "【2026.11.30 長線夢想派】持續高調看好顛覆性創新、自駕與 AI 應用長線潛力。 ⚠️【高利率警訊】美債 10Y 高達 4.94%，對高本益比/無獲利成長股殺傷力最大，退休防禦資金嚴禁重押。",
         "stocks": [
-            "SPCX",
             "TSLA",
             "PLTR"
         ],
-        "entryPoint": "以零槓桿現股長線持有太空與顛覆性創新核心資產。",
-        "instMatch": 2
+        "entryPoint": "高波動題材股嚴禁槓桿，空頭格局維持 0% 部位。",
+        "instMatch": 1
     }
 ];
 
@@ -167,31 +164,14 @@ const twInfluencersData = [
         "tier": "Core",
         "brierScore": "0.110",
         "ece": "3%",
-        "viewpoint": "【2026.11.30 最新】供應鏈調查顯示 AI 伺服器機櫃（Blackwell / Helios）與 800G/1.6T 光模組出貨動能強勁，台積電先進封裝與 2nm 產能持續滿載，昨日台股非理性急殺創造極佳長線價值區。",
+        "viewpoint": "【2026.11.30 即時數據校準】AI 伺服器與先進製程長線供應鏈能見度仍在，但台股加權 (41119.55，距季線 -8.7%) 與台積電 (2280.0 元，距季線 -3.8%) 目前仍處季線下方修正整理，基本面好不等於短線能抄底，須防外資提款賣壓。",
         "stocks": [
             "台積電 2330",
             "鴻海 2317",
             "廣達 2382"
         ],
-        "entryPoint": "台積電現貨 (2280.0元) 大幅折價於 ADR (+2.0%)，靜待開盤跳空止跌收腳。",
-        "instMatch": 5
-    },
-    {
-        "name": "詹家鴻 (Daniel Chiang)",
-        "avatar": "https://ui-avatars.com/api/?name=DC&background=2980b9&color=fff",
-        "market": "TW",
-        "type": "Morgan Stanley HW",
-        "tier": "Core",
-        "brierScore": "0.125",
-        "ece": "4%",
-        "viewpoint": "【2026.11.30 最新】摩根士丹利指出 AMD 資料中心營收翻倍與美系雲端大廠發債擴充算力，直接受惠者皆為台灣晶圓代工、AI 伺服器 ODM 與散熱供應鏈。",
-        "stocks": [
-            "台積電 2330",
-            "廣達 2382",
-            "奇鋐 3017"
-        ],
-        "entryPoint": "鎖定三率三升且受惠美系 CSP 資本支出上調之核心硬體龍頭。",
-        "instMatch": 5
+        "entryPoint": "🛑 季線下觀望：台積電 (2280.0 元) 低於季線 (2369.83)，ADR 折溢價 +2.0%，靜待站回季線再右側佈局。",
+        "instMatch": 2
     },
     {
         "name": "陸行之 (Andrew Lu)",
@@ -201,47 +181,13 @@ const twInfluencersData = [
         "tier": "Alpha",
         "brierScore": "0.190",
         "ece": "4%",
-        "viewpoint": "【2026.11.30 最新】無論輝達、AMD 或雲端大廠自研 ASIC 晶片誰勝出，100% 皆須由台積電先進製程代工；台積電簽下亞利桑那 25 年 1.88GW 供電長約，長線壟斷地位無可撼動。",
+        "viewpoint": "【2026.11.30 即時數據校準】先進製程代工護城河長期不變，但須持續追蹤美系雲端巨頭資本支出回收效率與關稅政策變數；目前台積電 ADR (353.34 美元) 折溢價 +2.0%，現貨 (2280.0 元) 距季線 -3.8%。",
         "stocks": [
             "台積電 2330",
             "聯發科 2454"
         ],
-        "entryPoint": "台積電 ADR (353.34美元) 溢價高達 +2.0%，現貨逢恐慌錯殺堅定抱牢。",
-        "instMatch": 5
-    },
-    {
-        "name": "程正樺 (Tenor Capital)",
-        "avatar": "https://ui-avatars.com/api/?name=CH&background=27ae60&color=fff",
-        "market": "TW",
-        "type": "Supply Chain",
-        "tier": "Alpha",
-        "brierScore": "0.195",
-        "ece": "4%",
-        "viewpoint": "【2026.11.30 最新】美股費半強彈 3%、SMCI 與 Arista 財測大舉上修，破除市場對 AI 硬體拉貨放緩的謠言；台股昨日爆量下影線完成籌碼換手，將迎來強勢修復。",
-        "stocks": [
-            "台積電 2330",
-            "廣達 2382",
-            "台達電 2308"
-        ],
-        "entryPoint": "觀察季線生命線支撐與爆量換手紅K，不追高、分批穩健持有。",
-        "instMatch": 4
-    },
-    {
-        "name": "曲建仲 (曲博)",
-        "avatar": "https://ui-avatars.com/api/?name=CB&background=8e44ad&color=fff",
-        "market": "TW",
-        "type": "Tech Due Diligence",
-        "tier": "Alpha",
-        "brierScore": "0.210",
-        "ece": "5%",
-        "viewpoint": "【2026.11.30 最新】Arista 財報創歷史最高增速，加上磷化銦襯底與光模組長單湧現，證實 AI 叢集擴張正全面引爆 800G/1.6T 光通訊與 CPO 矽光子剛性需求。",
-        "stocks": [
-            "日月光投控 3711",
-            "訊芯-KY 6451",
-            "上銓 3363"
-        ],
-        "entryPoint": "聚焦具備實質封測產能與營收貢獻之光通訊及先進封裝領導廠。",
-        "instMatch": 4
+        "entryPoint": "台積電尚未站回季線 (2369.83)，嚴守資金控管、不急於左側接刀。",
+        "instMatch": 2
     },
     {
         "name": "林啟超 (國泰世華)",
@@ -251,31 +197,14 @@ const twInfluencersData = [
         "tier": "Core",
         "brierScore": "0.200",
         "ece": "4%",
-        "viewpoint": "【2026.11.30 最新】美元兌台幣位於 32.91 附近，隨美股科技財報報喜與中東緊張降溫，外資期現貨提款壓力減輕；建議投資人維持充沛現金流、避免融資高槓桿以應對匯率與國際盤波動。",
+        "viewpoint": "【2026.11.30 即時數據校準】美元兌台幣位於 32.92、美債 10Y 殖利率 4.94%；強勢美元與高利率環境易引發外資匯出與台股波動，美元資產直接停泊超短債 (SGOV) 優於盲目換回低利台幣。",
         "stocks": [
+            "SGOV",
             "台幣匯率",
-            "00406A",
-            "富邦金 2881"
+            "兆豐金 2886"
         ],
-        "entryPoint": "白天外匯盤分批換匯鎖定匯差，股票部位嚴守低槓桿與高現金紀律。",
-        "instMatch": 4
-    },
-    {
-        "name": "谷月涵 (QIC 寬量國際)",
-        "avatar": "https://ui-avatars.com/api/?name=PK&background=7f8c8d&color=fff",
-        "market": "TW",
-        "type": "Foreign Capital Flow",
-        "tier": "Inverse",
-        "brierScore": "0.320",
-        "ece": "8%",
-        "viewpoint": "【2026.11.30 最新】台股急跌後外資重新審視基本面與本益比，具備高殖利率與實質 AI 獲利保護的權值股及主動型收益 ETF 將優先獲得法人回補。",
-        "stocks": [
-            "台積電 2330",
-            "00406A",
-            "防禦型價值股"
-        ],
-        "entryPoint": "保留高比例現金防禦，等待市場量縮止穩或爆量收腳訊號。",
-        "instMatch": 2
+        "entryPoint": "高利率與強美元期間，原幣美元優先配置 SGOV 短債防禦，台股金融避開壽險債券風險。",
+        "instMatch": 5
     },
     {
         "name": "財報狗",
@@ -285,47 +214,63 @@ const twInfluencersData = [
         "tier": "Core",
         "brierScore": "0.230",
         "ece": "5%",
-        "viewpoint": "【2026.11.30 最新】透過三率三升（毛利率、營益率、淨利率同步成長）量化篩選，台積電、奇鋐與廣達等 AI 基建核心股基本面依然強悍，短線系統性修正後投資價值浮現。",
+        "viewpoint": "【2026.11.30 即時數據校準】「三率三升（毛利率、營益率、淨利率同步成長）」是篩選好公司的基本功，但在台股大盤跌破季線的空頭格局下，仍必須嚴格配合 60MA 季線與 60 日 AVWAP 確認趨勢，避免賺了財報、賠了估值。",
+        "stocks": [
+            "2355 敬鵬",
+            "台積電 2330",
+            "兆豐金 2886"
+        ],
+        "entryPoint": "基本面三率三升 ＋ 技術面站穩 20 週線與 60 日 AVWAP 缺一不可。",
+        "instMatch": 4
+    },
+    {
+        "name": "程正樺 (Tenor Capital)",
+        "avatar": "https://ui-avatars.com/api/?name=CH&background=27ae60&color=fff",
+        "market": "TW",
+        "type": "Supply Chain",
+        "tier": "Alpha",
+        "brierScore": "0.195",
+        "ece": "4%",
+        "viewpoint": "【2026.11.30 即時數據校準】硬體供應鏈須緊盯 AI 訂單真實消化進度與關稅轉嫁能力；目前台股大盤 (41119.55) 距季線 -8.7%，多數電子權值仍在均線下方，短線反彈先視為籌碼整理。",
         "stocks": [
             "台積電 2330",
-            "奇鋐 3017",
+            "台達電 2308",
             "廣達 2382"
         ],
-        "entryPoint": "堅持三率三升基本面護城河，配合季線 MA60 與 KD 止跌訊號操作。",
-        "instMatch": 4
+        "entryPoint": "嚴守季線生命線，破線不攤平、站回才分批承接。",
+        "instMatch": 2
+    },
+    {
+        "name": "谷月涵 (QIC 寬量國際)",
+        "avatar": "https://ui-avatars.com/api/?name=PK&background=7f8c8d&color=fff",
+        "market": "TW",
+        "type": "Foreign Capital Flow",
+        "tier": "Inverse",
+        "brierScore": "0.320",
+        "ece": "8%",
+        "viewpoint": "【2026.11.30 即時數據校準】外資動向高度受美元匯率 (32.92) 與美債殖利率 (4.94%) 牽動；在系統性波動期，高現金比例與防禦型配置是唯一保命符。",
+        "stocks": [
+            "SGOV",
+            "0050",
+            "防禦型價值股"
+        ],
+        "entryPoint": "保留高比例現金防禦，等待外資空單明顯收斂與大盤站回季線。",
+        "instMatch": 3
     },
     {
         "name": "郭哲榮",
         "avatar": "https://ui-avatars.com/api/?name=JR&background=c0392b&color=fff",
         "market": "TW",
-        "type": "Retail Hype",
+        "type": "Retail Hype (反指標)",
         "tier": "Inverse",
         "brierScore": "0.450",
         "ece": "15%",
-        "viewpoint": "【2026.11.30 最新】昨日台股爆量重挫純屬非理性恐慌清洗浮額，隨美股費半大漲 3% 與 AMD 盤後狂飆，台股將迎來強勁報復性反彈，權值股與 ETF 絕不殺低！",
+        "viewpoint": "【2026.11.30 反指標監控】市場名嘴在急跌時常高喊「報復性反彈、絕不殺低」。⚠️ 雙師提醒：目前台股距季線 -8.7%，切勿受情緒話術影響而盲目滿倉抄底。",
         "stocks": [
             "0050",
-            "台積電 2330",
-            "鴻海 2317"
+            "台積電 2330"
         ],
-        "entryPoint": "恐慌爆量底部切勿砍在阿呆谷，靜待反彈收復均線。",
-        "instMatch": 1
-    },
-    {
-        "name": "錢線百分百 (非凡財經)",
-        "avatar": "https://ui-avatars.com/api/?name=CX&background=e74c3c&color=fff",
-        "market": "TW",
-        "type": "Retail Hype",
-        "tier": "Inverse",
-        "brierScore": "0.430",
-        "ece": "14%",
-        "viewpoint": "【2026.11.30 最新】聚焦美股 AI 財報大驚喜（AMD、SMCI、Arista）與台積電 ADR 高溢價（+2.0%）對台股開盤的激勵效應，鎖定率先站回均線的 AI 權值與散熱光通訊族群。",
-        "stocks": [
-            "台積電 2330",
-            "鴻海 2317",
-            "奇鋐 3017"
-        ],
-        "entryPoint": "開高勿盲目追價，以買進日低點與季線作為波段防守依據。",
+        "entryPoint": "反指標警示：不聽情緒喊單，一切以均線與停損紀律為準。",
         "instMatch": 1
     }
 ];
