@@ -54,6 +54,7 @@
   }
 
   let latestData = null;
+  let kolRsiData = null;
 
   function render() {
     const host = document.getElementById('nou-gen31-sentinel');
@@ -184,6 +185,15 @@
           <strong style="color:#ffb800;">⚠️ 拾人牙慧防追高鐵律：</strong>${esc(mg.action_note || '看名嘴觀點前先確認站穩季線與財報無雷，嚴守現金底線！')}
         </div>
 
+        ${kolRsiData ? `
+        <div style="margin-top:10px;padding:10px 12px;border-radius:10px;background:rgba(0,240,255,0.08);border:1px solid rgba(0,240,255,0.28);font-size:12.5px;color:#e0f2fe;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;">
+          <div>
+            <strong style="color:#38bdf8;">🧬 KOL RSI 自我遞迴對帳閉環（已啟動）：</strong>
+            累計追蹤 <strong>${esc(kolRsiData.total_predictions_logged)}</strong> 筆喊盤（5D 結算 <strong>${esc(kolRsiData.settled_5d_count)}</strong> / 20D 結算 <strong>${esc(kolRsiData.settled_20d_count)}</strong>）· 滿 ${esc(kolRsiData.auto_promotion_min_samples || 5)} 筆自動貝氏更新 Brier Score 與升降級（勝率 &lt;40% 降反指標）
+          </div>
+          <span style="color:#94a3b8;font-family:monospace;font-size:11.5px;">對帳時間 ${esc(kolRsiData.updated_at)}</span>
+        </div>` : ''}
+
         ${proHtml}
       </section>
     `;
@@ -196,7 +206,13 @@
 
   async function fetchGen31() {
     try {
-      const res = await fetch(`${GEN31_URL}?t=${Date.now()}`, { cache: 'no-store' });
+      const [res, rsiRes] = await Promise.all([
+        fetch(`${GEN31_URL}?t=${Date.now()}`, { cache: 'no-store' }),
+        fetch(`./kol_rsi_ledger.json?t=${Date.now()}`, { cache: 'no-store' }).catch(() => null),
+      ]);
+      if (rsiRes && rsiRes.ok) {
+        kolRsiData = await rsiRes.json();
+      }
       if (res.ok) {
         const json = await res.json();
         if (json && json.macro_geopolitics) {

@@ -571,6 +571,11 @@ def main():
         }
     ]
 
+    # 3.5 Run KOL RSI Recursive Self-Improvement Closed Loop (Log -> 5D/20D Settle -> Bayesian Brier & Tier Update)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from kol_rsi_engine import run_kol_rsi_cycle
+    run_kol_rsi_cycle(BASE_DIR, us_data, tw_data, fetch_yahoo_chart)
+
     script_path = os.path.join(BASE_DIR, 'script.js')
     with open(script_path, 'r', encoding='utf-8') as f:
         script_js = f.read()

@@ -14,8 +14,9 @@ const usInfluencersData = [
             "QQQ",
             "SGOV"
         ],
-        "entryPoint": "🛑 破年線防呆：NVDA 未重新站回 Zero-Gamma (199.09) 與 200MA (202.68) 前嚴禁追高，僅列觀察。",
-        "instMatch": 2
+        "entryPoint": "🛑 破年線防呆：NVDA 未重新站回 Zero-Gamma (199.09) 與 200MA (202.68) 前嚴禁追高，僅列觀察。｜🧬 RSI 追蹤中 (1筆 / 已結算0筆)",
+        "instMatch": 2,
+        "rsiBadge": "🧬 RSI 追蹤中 (1筆 / 已結算0筆)"
     },
     {
         "name": "Cem Karsan (Kai Volatility)",
@@ -25,14 +26,15 @@ const usInfluencersData = [
         "tier": "Alpha",
         "brierScore": "0.088",
         "ece": "2%",
-        "viewpoint": "【2026.11.30 即時數據校準】⚠️ VIX 高居 23.48（高波動警戒區）、SKEW 達 145.9；在高波動與高利率 (4.94%) 環境下，短線反彈多屬空頭回補與波動交易，VIX 未明確壓回 20 以下前切勿追價。",
+        "viewpoint": "【2026.11.30 即時數據校準】⚠️ VIX 高居 23.96（高波動警戒區）、SKEW 達 145.9；在高波動與高利率 (4.94%) 環境下，短線反彈多屬空頭回補與波動交易，VIX 未明確壓回 20 以下前切勿追價。",
         "stocks": [
             "SGOV",
             "VIX",
             "SPX"
         ],
-        "entryPoint": "VIX 仍在 20 以上高壓區，保留 55%~70% 現金/短債防禦，靜待波動率真正降溫。",
-        "instMatch": 2
+        "entryPoint": "VIX 仍在 20 以上高壓區，保留 55%~70% 現金/短債防禦，靜待波動率真正降溫。｜🧬 RSI 追蹤中 (1筆 / 已結算0筆)",
+        "instMatch": 2,
+        "rsiBadge": "🧬 RSI 追蹤中 (1筆 / 已結算0筆)"
     },
     {
         "name": "Charlie McElligott (Nomura)",
@@ -48,8 +50,9 @@ const usInfluencersData = [
             "SPX",
             "GLD"
         ],
-        "entryPoint": "🛑 CTA 警戒：SPX 未收復 7354 與季線 7603 前，嚴禁高槓桿與追高，維持高現金水位。",
-        "instMatch": 2
+        "entryPoint": "🛑 CTA 警戒：SPX 未收復 7354 與季線 7603 前，嚴禁高槓桿與追高，維持高現金水位。｜🧬 RSI 追蹤中 (1筆 / 已結算0筆)",
+        "instMatch": 2,
+        "rsiBadge": "🧬 RSI 追蹤中 (1筆 / 已結算0筆)"
     },
     {
         "name": "Howard Marks (Oaktree)",
@@ -65,8 +68,9 @@ const usInfluencersData = [
             "PGR",
             "LLY"
         ],
-        "entryPoint": "堅持零槓桿現股＋SGOV 超短債現金盾配置，確保任何回檔都有充足容錯率。",
-        "instMatch": 5
+        "entryPoint": "堅持零槓桿現股＋SGOV 超短債現金盾配置，確保任何回檔都有充足容錯率。｜🧬 RSI 追蹤中 (1筆 / 已結算0筆)",
+        "instMatch": 5,
+        "rsiBadge": "🧬 RSI 追蹤中 (1筆 / 已結算0筆)"
     },
     {
         "name": "Stanley Druckenmiller",
@@ -82,8 +86,9 @@ const usInfluencersData = [
             "LLY",
             "PGR"
         ],
-        "entryPoint": "空頭／高利率期先守美元短債與防禦龍頭，科技權值待站回季線再切入。",
-        "instMatch": 5
+        "entryPoint": "空頭／高利率期先守美元短債與防禦龍頭，科技權值待站回季線再切入。｜🧬 RSI 追蹤中 (1筆 / 已結算0筆)",
+        "instMatch": 5,
+        "rsiBadge": "🧬 RSI 追蹤中 (1筆 / 已結算0筆)"
     },
     {
         "name": "Dylan Patel (SemiAnalysis)",
@@ -99,8 +104,9 @@ const usInfluencersData = [
             "NVDA",
             "AMD"
         ],
-        "entryPoint": "⚠️ 估值修正期：TSM (353.34) / NVDA (150.49) 均處均線下方，右側交易必須等站回 60MA/200MA 再動手。",
-        "instMatch": 2
+        "entryPoint": "⚠️ 估值修正期：TSM (353.34) / NVDA (150.49) 均處均線下方，右側交易必須等站回 60MA/200MA 再動手。｜🧬 RSI 追蹤中 (1筆 / 已結算0筆)",
+        "instMatch": 2,
+        "rsiBadge": "🧬 RSI 追蹤中 (1筆 / 已結算0筆)"
     },
     {
         "name": "Tom Lee (Fundstrat)",
@@ -110,14 +116,15 @@ const usInfluencersData = [
         "tier": "Core",
         "brierScore": "0.220",
         "ece": "5%",
-        "viewpoint": "【2026.11.30 賣方多頭觀點】仍維持結構性偏多立場，押注企業獲利韌性與季節性反彈動能。 ⚠️【系統風險提醒】目前 SPX (7297.49) 低於季線 (7603) 且 VIX 達 23.48，賣方喊買在空頭格局常屬「跌深反彈」，慎防二次探底！",
+        "viewpoint": "【2026.11.30 賣方多頭觀點】仍維持結構性偏多立場，押注企業獲利韌性與季節性反彈動能。 ⚠️【系統風險提醒】目前 SPX (7297.49) 低於季線 (7603) 且 VIX 達 23.96，賣方喊買在空頭格局常屬「跌深反彈」，慎防二次探底！",
         "stocks": [
             "SPY",
             "IWM",
             "NVDA"
         ],
-        "entryPoint": "僅作多頭情緒參考；在雙師體系下，未站回 60MA 與 AVWAP 前絕不跟單抄底。",
-        "instMatch": 1
+        "entryPoint": "僅作多頭情緒參考；在雙師體系下，未站回 60MA 與 AVWAP 前絕不跟單抄底。｜🧬 RSI 追蹤中 (1筆 / 已結算0筆)",
+        "instMatch": 1,
+        "rsiBadge": "🧬 RSI 追蹤中 (1筆 / 已結算0筆)"
     },
     {
         "name": "Jim Cramer",
@@ -127,14 +134,15 @@ const usInfluencersData = [
         "tier": "Inverse",
         "brierScore": "0.410",
         "ece": "12%",
-        "viewpoint": "【2026.11.30 散戶情緒監控】媒體熱點仍高度聚焦 AI 晶片與科技巨頭短線消息面波動。 ⚠️【反指標警戒】目前大盤處於高波動空頭警戒區 (VIX 23.48)，切忌因節目喊買而盲目追反彈。",
+        "viewpoint": "【2026.11.30 散戶情緒監控】媒體熱點仍高度聚焦 AI 晶片與科技巨頭短線消息面波動。 ⚠️【反指標警戒】目前大盤處於高波動空頭警戒區 (VIX 23.96)，切忌因節目喊買而盲目追反彈。",
         "stocks": [
             "NVDA",
             "AMD",
             "AMZN"
         ],
-        "entryPoint": "反向指標參考：大漲不追高、跌破季線絕不接飛刀。",
-        "instMatch": 1
+        "entryPoint": "反向指標參考：大漲不追高、跌破季線絕不接飛刀。｜🧬 RSI 追蹤中 (1筆 / 已結算0筆)",
+        "instMatch": 1,
+        "rsiBadge": "🧬 RSI 追蹤中 (1筆 / 已結算0筆)"
     },
     {
         "name": "Cathie Wood (ARK Invest)",
@@ -149,8 +157,9 @@ const usInfluencersData = [
             "TSLA",
             "PLTR"
         ],
-        "entryPoint": "高波動題材股嚴禁槓桿，空頭格局維持 0% 部位。",
-        "instMatch": 1
+        "entryPoint": "高波動題材股嚴禁槓桿，空頭格局維持 0% 部位。｜🧬 RSI 追蹤中 (1筆 / 已結算0筆)",
+        "instMatch": 1,
+        "rsiBadge": "🧬 RSI 追蹤中 (1筆 / 已結算0筆)"
     }
 ];
 
@@ -170,8 +179,9 @@ const twInfluencersData = [
             "鴻海 2317",
             "廣達 2382"
         ],
-        "entryPoint": "🛑 季線下觀望：台積電 (2280.0 元) 低於季線 (2369.83)，ADR 折溢價 +2.0%，靜待站回季線再右側佈局。",
-        "instMatch": 2
+        "entryPoint": "🛑 季線下觀望：台積電 (2280.0 元) 低於季線 (2369.83)，ADR 折溢價 +2.0%，靜待站回季線再右側佈局。｜🧬 RSI 追蹤中 (1筆 / 已結算0筆)",
+        "instMatch": 2,
+        "rsiBadge": "🧬 RSI 追蹤中 (1筆 / 已結算0筆)"
     },
     {
         "name": "陸行之 (Andrew Lu)",
@@ -186,8 +196,9 @@ const twInfluencersData = [
             "台積電 2330",
             "聯發科 2454"
         ],
-        "entryPoint": "台積電尚未站回季線 (2369.83)，嚴守資金控管、不急於左側接刀。",
-        "instMatch": 2
+        "entryPoint": "台積電尚未站回季線 (2369.83)，嚴守資金控管、不急於左側接刀。｜🧬 RSI 追蹤中 (1筆 / 已結算0筆)",
+        "instMatch": 2,
+        "rsiBadge": "🧬 RSI 追蹤中 (1筆 / 已結算0筆)"
     },
     {
         "name": "林啟超 (國泰世華)",
@@ -197,14 +208,15 @@ const twInfluencersData = [
         "tier": "Core",
         "brierScore": "0.200",
         "ece": "4%",
-        "viewpoint": "【2026.11.30 即時數據校準】美元兌台幣位於 32.92、美債 10Y 殖利率 4.94%；強勢美元與高利率環境易引發外資匯出與台股波動，美元資產直接停泊超短債 (SGOV) 優於盲目換回低利台幣。",
+        "viewpoint": "【2026.11.30 即時數據校準】美元兌台幣位於 32.91、美債 10Y 殖利率 4.94%；強勢美元與高利率環境易引發外資匯出與台股波動，美元資產直接停泊超短債 (SGOV) 優於盲目換回低利台幣。",
         "stocks": [
             "SGOV",
             "台幣匯率",
             "兆豐金 2886"
         ],
-        "entryPoint": "高利率與強美元期間，原幣美元優先配置 SGOV 短債防禦，台股金融避開壽險債券風險。",
-        "instMatch": 5
+        "entryPoint": "高利率與強美元期間，原幣美元優先配置 SGOV 短債防禦，台股金融避開壽險債券風險。｜🧬 RSI 追蹤中 (1筆 / 已結算0筆)",
+        "instMatch": 5,
+        "rsiBadge": "🧬 RSI 追蹤中 (1筆 / 已結算0筆)"
     },
     {
         "name": "財報狗",
@@ -220,8 +232,9 @@ const twInfluencersData = [
             "台積電 2330",
             "兆豐金 2886"
         ],
-        "entryPoint": "基本面三率三升 ＋ 技術面站穩 20 週線與 60 日 AVWAP 缺一不可。",
-        "instMatch": 4
+        "entryPoint": "基本面三率三升 ＋ 技術面站穩 20 週線與 60 日 AVWAP 缺一不可。｜🧬 RSI 追蹤中 (1筆 / 已結算0筆)",
+        "instMatch": 4,
+        "rsiBadge": "🧬 RSI 追蹤中 (1筆 / 已結算0筆)"
     },
     {
         "name": "程正樺 (Tenor Capital)",
@@ -237,8 +250,9 @@ const twInfluencersData = [
             "台達電 2308",
             "廣達 2382"
         ],
-        "entryPoint": "嚴守季線生命線，破線不攤平、站回才分批承接。",
-        "instMatch": 2
+        "entryPoint": "嚴守季線生命線，破線不攤平、站回才分批承接。｜🧬 RSI 追蹤中 (1筆 / 已結算0筆)",
+        "instMatch": 2,
+        "rsiBadge": "🧬 RSI 追蹤中 (1筆 / 已結算0筆)"
     },
     {
         "name": "谷月涵 (QIC 寬量國際)",
@@ -248,14 +262,15 @@ const twInfluencersData = [
         "tier": "Inverse",
         "brierScore": "0.320",
         "ece": "8%",
-        "viewpoint": "【2026.11.30 即時數據校準】外資動向高度受美元匯率 (32.92) 與美債殖利率 (4.94%) 牽動；在系統性波動期，高現金比例與防禦型配置是唯一保命符。",
+        "viewpoint": "【2026.11.30 即時數據校準】外資動向高度受美元匯率 (32.91) 與美債殖利率 (4.94%) 牽動；在系統性波動期，高現金比例與防禦型配置是唯一保命符。",
         "stocks": [
             "SGOV",
             "0050",
             "防禦型價值股"
         ],
-        "entryPoint": "保留高比例現金防禦，等待外資空單明顯收斂與大盤站回季線。",
-        "instMatch": 3
+        "entryPoint": "保留高比例現金防禦，等待外資空單明顯收斂與大盤站回季線。｜🧬 RSI 追蹤中 (1筆 / 已結算0筆)",
+        "instMatch": 3,
+        "rsiBadge": "🧬 RSI 追蹤中 (1筆 / 已結算0筆)"
     },
     {
         "name": "郭哲榮",
@@ -270,8 +285,9 @@ const twInfluencersData = [
             "0050",
             "台積電 2330"
         ],
-        "entryPoint": "反指標警示：不聽情緒喊單，一切以均線與停損紀律為準。",
-        "instMatch": 1
+        "entryPoint": "反指標警示：不聽情緒喊單，一切以均線與停損紀律為準。｜🧬 RSI 追蹤中 (1筆 / 已結算0筆)",
+        "instMatch": 1,
+        "rsiBadge": "🧬 RSI 追蹤中 (1筆 / 已結算0筆)"
     }
 ];
 
