@@ -1,20 +1,20 @@
 {
-    "last_updated": "2026-12-02 00:30:11",
+    "last_updated": "2026-12-02 08:54:49",
     "derivatives": {
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "dix": {
-            "value": 45.1,
+            "value": 46.6,
             "status": "機構暗池逢低吸籌 (Bullish Dark Pool)",
             "color": "#2ecc71"
         },
         "tail_risk": {
-            "skew": 148.46,
-            "vix": 19.74,
+            "skew": 152.58,
+            "vix": 19.26,
             "status": "恐慌溢價溫和・風險可控",
             "color": "#2ecc71"
         },
         "liquidity_levels": {
-            "current_spx": 7400.97,
+            "current_spx": 7404.2,
             "gamma_flip": 7591,
             "cta_sell_trigger": 7360,
             "status": "跌破季線 (7591)・回測 CTA 觸發線 (7360)・嚴控倉位",
@@ -33,7 +33,7 @@
             "status": "空頭防禦輪動：美債10Y 5.05% 壓抑估值，資金轉進 SGOV 短債與高現金流防禦股"
         },
         "gex": {
-            "value": 3.67,
+            "value": 4.17,
             "status": "正Gamma緩衝（但仍須尊重均線趨勢）",
             "color": "#f39c12"
         }
@@ -43,25 +43,25 @@
             {
                 "name": "PTT Stock (台股)",
                 "score": 38,
-                "label": "季線下防守觀望 | 大盤距季線 -7.8%、2330 距季線 -3.8%",
+                "label": "季線下防守觀望 | 大盤距季線 -7.8%、2330 距季線 -3.7%",
                 "color": "#e74c3c"
             },
             {
                 "name": "Reddit r/stocks (美股)",
                 "score": 40,
-                "label": "高波動多空拉鋸 | VIX=19.74、10Y美債=5.05%，慎防空頭反彈追高",
+                "label": "高波動多空拉鋸 | VIX=19.26、10Y美債=5.05%，慎防空頭反彈追高",
                 "color": "#f39c12"
             },
             {
                 "name": "機構宏觀防線",
                 "score": 32,
-                "label": "SGOV (100.42) 現金盾優先，待均線翻多再擴大曝險",
+                "label": "SGOV (100.4) 現金盾優先，待均線翻多再擴大曝險",
                 "color": "#e74c3c"
             }
         ],
         "macro_confidence": {
             "score": 35,
-            "label": "防守優先：美債10Y 5.05% ＋ VIX 19.74，嚴守高現金與均線紀律"
+            "label": "防守優先：美債10Y 5.05% ＋ VIX 19.26，嚴守高現金與均線紀律"
         }
     },
     "alt_fundamentals": [
@@ -70,21 +70,21 @@
             "sector": "無風險短債防禦",
             "signal": "美債 10Y 殖利率 5.05% 高利率環境",
             "probability": "極高",
-            "description": "SGOV 現價 100.42 美元，本金波動極低且穩領美元短債息，為空頭與高波動時期最強現金停泊防線。"
+            "description": "SGOV 現價 100.4 美元，本金波動極低且穩領美元短債息，為空頭與高波動時期最強現金停泊防線。"
         },
         {
             "ticker": "NVDA / AI 算力",
             "sector": "AI 數據中心算力",
             "signal": "200日年線與 Zero-Gamma 趨勢監控",
             "probability": "警戒觀望",
-            "description": "NVDA 現價 157.5 美元已跌破 200MA (202.38，乖離 -22.2%)，屬空方控盤禁區，未站回均線前嚴禁左側接刀；Zero-Gamma 參考位 196.69 美元。"
+            "description": "NVDA 現價 156.67 美元已跌破 200MA (202.37，乖離 -22.6%)，屬空方控盤禁區，未站回均線前嚴禁左側接刀；Zero-Gamma 參考位 196.68 美元。"
         },
         {
             "ticker": "TSM / 2330.TW",
             "sector": "先進製程權值核心",
-            "signal": "ADR 溢價 (+8.2%) 與季線位置檢核",
+            "signal": "ADR 溢價 (+9.2%) 與季線位置檢核",
             "probability": "等待站回季線",
-            "description": "TSM ADR (374.66 美元，距季線 -10.1%) 與台股 2330 (2280.0 元，距季線 -3.8%) 仍處季線下方整理，短線反彈以壓力視之；ADR 折溢價目前為 +8.2%（匯率 32.91）。"
+            "description": "TSM ADR (378.32 美元，距季線 -9.2%) 與台股 2330 (2280.0 元，距季線 -3.7%) 仍處季線下方整理，短線反彈以壓力視之；ADR 折溢價目前為 +9.2%（匯率 32.9）。"
         },
         {
             "ticker": "PGR / LLY",
