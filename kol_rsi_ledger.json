@@ -1,9 +1,9 @@
 {
   "engine": "KOL-RSI-ClosedLoop-v1",
-  "updated_at": "2026-12-09 01:32:13",
+  "updated_at": "2026-12-09 07:40:27",
   "total_predictions_logged": 160,
-  "added_today": 16,
-  "newly_settled_today": 16,
+  "added_today": 0,
+  "newly_settled_today": 0,
   "settled_5d_count": 80,
   "settled_20d_count": 0,
   "auto_promotion_min_samples": 5,
@@ -170,6 +170,66 @@
     }
   },
   "evolution_log": [
+    {
+      "date": "2026-12-09",
+      "kol": "Cem Karsan (Kai Volatility)",
+      "action": "DEMOTE_TO_INVERSE",
+      "reason": "實戰勝率 20.0% (<40%，樣本 5 筆)"
+    },
+    {
+      "date": "2026-12-09",
+      "kol": "Charlie McElligott (Nomura)",
+      "action": "DEMOTE_TO_INVERSE",
+      "reason": "實戰勝率 20.0% (<40%，樣本 5 筆)"
+    },
+    {
+      "date": "2026-12-09",
+      "kol": "Dylan Patel (SemiAnalysis)",
+      "action": "DEMOTE_TO_INVERSE",
+      "reason": "實戰勝率 20.0% (<40%，樣本 5 筆)"
+    },
+    {
+      "date": "2026-12-09",
+      "kol": "Tom Lee (Fundstrat)",
+      "action": "DEMOTE_TO_INVERSE",
+      "reason": "實戰勝率 0.0% (<40%，樣本 5 筆)"
+    },
+    {
+      "date": "2026-12-09",
+      "kol": "郭明錤 (Ming-Chi Kuo)",
+      "action": "PROMOTE_TO_ALPHA",
+      "reason": "實戰勝率 100.0% (>=65%，樣本 5 筆)"
+    },
+    {
+      "date": "2026-12-09",
+      "kol": "陸行之 (Andrew Lu)",
+      "action": "DEMOTE_TO_INVERSE",
+      "reason": "實戰勝率 0.0% (<40%，樣本 5 筆)"
+    },
+    {
+      "date": "2026-12-09",
+      "kol": "林啟超 (國泰世華)",
+      "action": "PROMOTE_TO_ALPHA",
+      "reason": "實戰勝率 100.0% (>=65%，樣本 5 筆)"
+    },
+    {
+      "date": "2026-12-09",
+      "kol": "財報狗",
+      "action": "PROMOTE_TO_ALPHA",
+      "reason": "實戰勝率 100.0% (>=65%，樣本 5 筆)"
+    },
+    {
+      "date": "2026-12-09",
+      "kol": "程正樺 (Tenor Capital)",
+      "action": "DEMOTE_TO_INVERSE",
+      "reason": "實戰勝率 0.0% (<40%，樣本 5 筆)"
+    },
+    {
+      "date": "2026-12-09",
+      "kol": "谷月涵 (QIC 寬量國際)",
+      "action": "PROMOTE_TO_ALPHA",
+      "reason": "實戰勝率 100.0% (>=65%，樣本 5 筆)"
+    },
     {
       "date": "2026-12-09",
       "kol": "Cem Karsan (Kai Volatility)",
