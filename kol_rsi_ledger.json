@@ -1,9 +1,9 @@
 {
   "engine": "KOL-RSI-ClosedLoop-v1",
-  "updated_at": "2026-12-08 02:08:23",
+  "updated_at": "2026-12-08 10:24:48",
   "total_predictions_logged": 144,
-  "added_today": 16,
-  "newly_settled_today": 16,
+  "added_today": 0,
+  "newly_settled_today": 0,
   "settled_5d_count": 64,
   "settled_20d_count": 0,
   "auto_promotion_min_samples": 5,
