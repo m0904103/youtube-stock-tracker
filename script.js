@@ -6,53 +6,53 @@ const usInfluencersData = [
         "market": "US",
         "type": "Options GEX & 0DTE",
         "tier": "Alpha",
-        "brierScore": "0.042",
+        "brierScore": "0.037",
         "ece": "1%",
-        "viewpoint": "【2026.12.08 即時數據校準】暗池 DIX 為 42.0%、GEX 為 1.43B 美元；⚠️ NVDA 現價 130.87 美元已跌破 200 日年線 (201.48，乖離 -35.0%) 且遠低於 Zero-Gamma (191.59)，上方層層套牢皆為壓力，反彈勿誤判為鐵底。",
+        "viewpoint": "【2026.12.09 即時數據校準】暗池 DIX 為 42.0%、GEX 為 1.43B 美元；⚠️ NVDA 現價 130.05 美元已跌破 200 日年線 (201.17，乖離 -35.4%) 且遠低於 Zero-Gamma (190.29)，上方層層套牢皆為壓力，反彈勿誤判為鐵底。",
         "stocks": [
             "NVDA",
             "QQQ",
             "SGOV"
         ],
-        "entryPoint": "🛑 破年線防呆：NVDA 未重新站回 Zero-Gamma (191.59) 與 200MA (201.48) 前嚴禁追高，僅列觀察。｜🧬 RSI 追蹤中 (9筆 / 已結算4筆)",
+        "entryPoint": "🛑 破年線防呆：NVDA 未重新站回 Zero-Gamma (190.29) 與 200MA (201.17) 前嚴禁追高，僅列觀察。｜🧬 RSI實戰驗證：勝率 100.0% (5筆結算)",
         "instMatch": 2,
-        "rsiBadge": "🧬 RSI 追蹤中 (9筆 / 已結算4筆)"
+        "rsiBadge": "🧬 RSI實戰驗證：勝率 100.0% (5筆結算)"
     },
     {
         "name": "Cem Karsan (Kai Volatility)",
         "avatar": "https://ui-avatars.com/api/?name=CK&background=9b59b6&color=fff",
         "market": "US",
         "type": "Vanna/Charm Flows",
-        "tier": "Alpha",
-        "brierScore": "0.382",
+        "tier": "Inverse",
+        "brierScore": "0.444",
         "ece": "2%",
-        "viewpoint": "【2026.12.08 即時數據校準】⚠️ VIX 高居 22.46（高波動警戒區）、SKEW 達 146.93；在高波動與高利率 (5.0%) 環境下，短線反彈多屬空頭回補與波動交易，VIX 未明確壓回 20 以下前切勿追價。",
+        "viewpoint": "【2026.12.09 即時數據校準】⚠️ VIX 高居 22.43（高波動警戒區）、SKEW 達 146.93；在高波動與高利率 (4.98%) 環境下，短線反彈多屬空頭回補與波動交易，VIX 未明確壓回 20 以下前切勿追價。",
         "stocks": [
             "SGOV",
             "VIX",
             "SPX"
         ],
-        "entryPoint": "VIX 仍在 20 以上高壓區，保留 55%~70% 現金/短債防禦，靜待波動率真正降溫。｜🧬 RSI 追蹤中 (9筆 / 已結算4筆)",
+        "entryPoint": "VIX 仍在 20 以上高壓區，保留 55%~70% 現金/短債防禦，靜待波動率真正降溫。｜🔻 RSI自動降級反指標 (實戰勝率 20.0% / 5筆)",
         "instMatch": 2,
-        "rsiBadge": "🧬 RSI 追蹤中 (9筆 / 已結算4筆)"
+        "rsiBadge": "🔻 RSI自動降級反指標 (實戰勝率 20.0% / 5筆)"
     },
     {
         "name": "Charlie McElligott (Nomura)",
         "avatar": "https://ui-avatars.com/api/?name=CM&background=ff0055&color=fff",
         "market": "US",
         "type": "CTA & Derivatives",
-        "tier": "Alpha",
-        "brierScore": "0.433",
+        "tier": "Inverse",
+        "brierScore": "0.490",
         "ece": "3%",
-        "viewpoint": "【2026.12.08 即時數據校準】⚠️ 標普 SPX (7222.54) 目前低於季線 (7571，-4.6%) 且跌破 CTA 長線觸發線 (7369，-2.0%)，趨勢量化基金轉向系統性減碼防守。",
+        "viewpoint": "【2026.12.09 即時數據校準】⚠️ 標普 SPX (7229.47) 目前低於季線 (7564，-4.4%) 且跌破 CTA 長線觸發線 (7371，-1.9%)，趨勢量化基金轉向系統性減碼防守。",
         "stocks": [
             "SGOV",
             "SPX",
             "GLD"
         ],
-        "entryPoint": "🛑 CTA 警戒：SPX 未收復 7369 與季線 7571 前，嚴禁高槓桿與追高，維持高現金水位。｜🧬 RSI 追蹤中 (9筆 / 已結算4筆)",
+        "entryPoint": "🛑 CTA 警戒：SPX 未收復 7371 與季線 7564 前，嚴禁高槓桿與追高，維持高現金水位。｜🔻 RSI自動降級反指標 (實戰勝率 20.0% / 5筆)",
         "instMatch": 2,
-        "rsiBadge": "🧬 RSI 追蹤中 (9筆 / 已結算4筆)"
+        "rsiBadge": "🔻 RSI自動降級反指標 (實戰勝率 20.0% / 5筆)"
     },
     {
         "name": "Howard Marks (Oaktree)",
@@ -60,17 +60,17 @@ const usInfluencersData = [
         "market": "US",
         "type": "Credit / Cycle",
         "tier": "Alpha",
-        "brierScore": "0.089",
+        "brierScore": "0.080",
         "ece": "3%",
-        "viewpoint": "【2026.12.08 即時數據校準】美債 10 年期殖利率高居 5.0%，無風險短債 (SGOV 100.47) 即可提供具吸引力的防禦收益；在信用利差與估值重新定價期，核心原則仍是「零槓桿、保本優先，絕不在黎明前因槓桿倒下」。",
+        "viewpoint": "【2026.12.09 即時數據校準】美債 10 年期殖利率高居 4.98%，無風險短債 (SGOV 100.49) 即可提供具吸引力的防禦收益；在信用利差與估值重新定價期，核心原則仍是「零槓桿、保本優先，絕不在黎明前因槓桿倒下」。",
         "stocks": [
             "SGOV",
             "PGR",
             "LLY"
         ],
-        "entryPoint": "堅持零槓桿現股＋SGOV 超短債現金盾配置，確保任何回檔都有充足容錯率。｜🧬 RSI 追蹤中 (9筆 / 已結算4筆)",
+        "entryPoint": "堅持零槓桿現股＋SGOV 超短債現金盾配置，確保任何回檔都有充足容錯率。｜🧬 RSI實戰驗證：勝率 100.0% (5筆結算)",
         "instMatch": 5,
-        "rsiBadge": "🧬 RSI 追蹤中 (9筆 / 已結算4筆)"
+        "rsiBadge": "🧬 RSI實戰驗證：勝率 100.0% (5筆結算)"
     },
     {
         "name": "Stanley Druckenmiller",
@@ -78,53 +78,53 @@ const usInfluencersData = [
         "market": "US",
         "type": "Macro / 13F",
         "tier": "Alpha",
-        "brierScore": "0.081",
+        "brierScore": "0.072",
         "ece": "2%",
-        "viewpoint": "【2026.12.08 即時數據校準】美債 10 年殖利率 5.0% 壓抑高估值科技股本益比，大資金正從「高資本支出燒錢股」輪動至「高自由現金流、具定價權與防禦屬性」標的；紀律上永遠先保本、等趨勢明朗再重押。",
+        "viewpoint": "【2026.12.09 即時數據校準】美債 10 年殖利率 4.98% 壓抑高估值科技股本益比，大資金正從「高資本支出燒錢股」輪動至「高自由現金流、具定價權與防禦屬性」標的；紀律上永遠先保本、等趨勢明朗再重押。",
         "stocks": [
             "SGOV",
             "LLY",
             "PGR"
         ],
-        "entryPoint": "空頭／高利率期先守美元短債與防禦龍頭，科技權值待站回季線再切入。｜🧬 RSI 追蹤中 (9筆 / 已結算4筆)",
+        "entryPoint": "空頭／高利率期先守美元短債與防禦龍頭，科技權值待站回季線再切入。｜🧬 RSI實戰驗證：勝率 100.0% (5筆結算)",
         "instMatch": 5,
-        "rsiBadge": "🧬 RSI 追蹤中 (9筆 / 已結算4筆)"
+        "rsiBadge": "🧬 RSI實戰驗證：勝率 100.0% (5筆結算)"
     },
     {
         "name": "Dylan Patel (SemiAnalysis)",
         "avatar": "https://ui-avatars.com/api/?name=DP&background=00ffcc&color=000",
         "market": "US",
         "type": "Semiconductor",
-        "tier": "Alpha",
-        "brierScore": "0.417",
+        "tier": "Inverse",
+        "brierScore": "0.475",
         "ece": "2%",
-        "viewpoint": "【2026.12.08 即時數據校準】長期 AI 算力與先進製程基本面具結構性需求，但短線股價反映估值修正（TSM 現價 340.8 距季線 -17.2%、NVDA 現價 130.87 距年線 -35.0%）；基本面研究與技術面進場必須分開執行。",
+        "viewpoint": "【2026.12.09 即時數據校準】長期 AI 算力與先進製程基本面具結構性需求，但短線股價反映估值修正（TSM 現價 340.21 距季線 -17.1%、NVDA 現價 130.05 距年線 -35.4%）；基本面研究與技術面進場必須分開執行。",
         "stocks": [
             "TSM",
             "NVDA",
             "AMD"
         ],
-        "entryPoint": "⚠️ 估值修正期：TSM (340.8) / NVDA (130.87) 均處均線下方，右側交易必須等站回 60MA/200MA 再動手。｜🧬 RSI 追蹤中 (9筆 / 已結算4筆)",
+        "entryPoint": "⚠️ 估值修正期：TSM (340.21) / NVDA (130.05) 均處均線下方，右側交易必須等站回 60MA/200MA 再動手。｜🔻 RSI自動降級反指標 (實戰勝率 20.0% / 5筆)",
         "instMatch": 2,
-        "rsiBadge": "🧬 RSI 追蹤中 (9筆 / 已結算4筆)"
+        "rsiBadge": "🔻 RSI自動降級反指標 (實戰勝率 20.0% / 5筆)"
     },
     {
         "name": "Tom Lee (Fundstrat)",
         "avatar": "https://ui-avatars.com/api/?name=TL&background=2ecc71&color=fff",
         "market": "US",
         "type": "Macro Bull (賣方偏多派)",
-        "tier": "Core",
-        "brierScore": "0.567",
+        "tier": "Inverse",
+        "brierScore": "0.610",
         "ece": "5%",
-        "viewpoint": "【2026.12.08 賣方多頭觀點】仍維持結構性偏多立場，押注企業獲利韌性與季節性反彈動能。 ⚠️【系統風險提醒】目前 SPX (7222.54) 低於季線 (7571) 且 VIX 達 22.46，賣方喊買在空頭格局常屬「跌深反彈」，慎防二次探底！",
+        "viewpoint": "【2026.12.09 賣方多頭觀點】仍維持結構性偏多立場，押注企業獲利韌性與季節性反彈動能。 ⚠️【系統風險提醒】目前 SPX (7229.47) 低於季線 (7564) 且 VIX 達 22.43，賣方喊買在空頭格局常屬「跌深反彈」，慎防二次探底！",
         "stocks": [
             "SPY",
             "IWM",
             "NVDA"
         ],
-        "entryPoint": "僅作多頭情緒參考；在雙師體系下，未站回 60MA 與 AVWAP 前絕不跟單抄底。｜🧬 RSI 追蹤中 (9筆 / 已結算4筆)",
+        "entryPoint": "僅作多頭情緒參考；在雙師體系下，未站回 60MA 與 AVWAP 前絕不跟單抄底。｜🔻 RSI自動降級反指標 (實戰勝率 0.0% / 5筆)",
         "instMatch": 1,
-        "rsiBadge": "🧬 RSI 追蹤中 (9筆 / 已結算4筆)"
+        "rsiBadge": "🔻 RSI自動降級反指標 (實戰勝率 0.0% / 5筆)"
     },
     {
         "name": "Jim Cramer",
@@ -132,17 +132,17 @@ const usInfluencersData = [
         "market": "US",
         "type": "Retail Sentiment (反指標)",
         "tier": "Inverse",
-        "brierScore": "0.228",
+        "brierScore": "0.205",
         "ece": "12%",
-        "viewpoint": "【2026.12.08 散戶情緒監控】媒體熱點仍高度聚焦 AI 晶片與科技巨頭短線消息面波動。 ⚠️【反指標警戒】目前大盤處於高波動空頭警戒區 (VIX 22.46)，切忌因節目喊買而盲目追反彈。",
+        "viewpoint": "【2026.12.09 散戶情緒監控】媒體熱點仍高度聚焦 AI 晶片與科技巨頭短線消息面波動。 ⚠️【反指標警戒】目前大盤處於高波動空頭警戒區 (VIX 22.43)，切忌因節目喊買而盲目追反彈。",
         "stocks": [
             "NVDA",
             "AMD",
             "AMZN"
         ],
-        "entryPoint": "反向指標參考：大漲不追高、跌破季線絕不接飛刀。｜🧬 RSI 追蹤中 (9筆 / 已結算4筆)",
+        "entryPoint": "反向指標參考：大漲不追高、跌破季線絕不接飛刀。｜🧬 RSI實戰驗證：勝率 100.0% (5筆結算)",
         "instMatch": 1,
-        "rsiBadge": "🧬 RSI 追蹤中 (9筆 / 已結算4筆)"
+        "rsiBadge": "🧬 RSI實戰驗證：勝率 100.0% (5筆結算)"
     },
     {
         "name": "Cathie Wood (ARK Invest)",
@@ -150,16 +150,16 @@ const usInfluencersData = [
         "market": "US",
         "type": "Disruptive Tech (高波動反指標)",
         "tier": "Inverse",
-        "brierScore": "0.544",
+        "brierScore": "0.590",
         "ece": "11%",
-        "viewpoint": "【2026.12.08 長線夢想派】持續高調看好顛覆性創新、自駕與 AI 應用長線潛力。 ⚠️【高利率警訊】美債 10Y 高達 5.0%，對高本益比/無獲利成長股殺傷力最大，退休防禦資金嚴禁重押。",
+        "viewpoint": "【2026.12.09 長線夢想派】持續高調看好顛覆性創新、自駕與 AI 應用長線潛力。 ⚠️【高利率警訊】美債 10Y 高達 4.98%，對高本益比/無獲利成長股殺傷力最大，退休防禦資金嚴禁重押。",
         "stocks": [
             "TSLA",
             "PLTR"
         ],
-        "entryPoint": "高波動題材股嚴禁槓桿，空頭格局維持 0% 部位。｜🧬 RSI 追蹤中 (9筆 / 已結算4筆)",
+        "entryPoint": "高波動題材股嚴禁槓桿，空頭格局維持 0% 部位。｜🧬 RSI實戰驗證：勝率 20.0% (5筆結算)",
         "instMatch": 1,
-        "rsiBadge": "🧬 RSI 追蹤中 (9筆 / 已結算4筆)"
+        "rsiBadge": "🧬 RSI實戰驗證：勝率 20.0% (5筆結算)"
     }
 ];
 
@@ -170,107 +170,107 @@ const twInfluencersData = [
         "avatar": "https://ui-avatars.com/api/?name=MK&background=e67e22&color=fff",
         "market": "TW",
         "type": "Supply Chain BOM",
-        "tier": "Core",
-        "brierScore": "0.061",
+        "tier": "Alpha",
+        "brierScore": "0.055",
         "ece": "3%",
-        "viewpoint": "【2026.12.08 即時數據校準】AI 伺服器與先進製程長線供應鏈能見度仍在，但台股加權 (38976.81，距季線 -12.3%) 與台積電 (2130.0 元，距季線 -9.4%) 目前仍處季線下方修正整理，基本面好不等於短線能抄底，須防外資提款賣壓。",
+        "viewpoint": "【2026.12.09 即時數據校準】AI 伺服器與先進製程長線供應鏈能見度仍在，但台股加權 (38976.81，距季線 -12.6%) 與台積電 (2130.0 元，距季線 -9.6%) 目前仍處季線下方修正整理，基本面好不等於短線能抄底，須防外資提款賣壓。",
         "stocks": [
             "台積電 2330",
             "鴻海 2317",
             "廣達 2382"
         ],
-        "entryPoint": "🛑 季線下觀望：台積電 (2130.0 元) 低於季線 (2350.75)，ADR 折溢價 +5.4%，靜待站回季線再右側佈局。｜🧬 RSI 追蹤中 (9筆 / 已結算4筆)",
+        "entryPoint": "🛑 季線下觀望：台積電 (2130.0 元) 低於季線 (2356.33)，ADR 折溢價 +5.3%，靜待站回季線再右側佈局。｜🔺 RSI實戰晉升Alpha (勝率 100.0% / 5筆)",
         "instMatch": 2,
-        "rsiBadge": "🧬 RSI 追蹤中 (9筆 / 已結算4筆)"
+        "rsiBadge": "🔺 RSI實戰晉升Alpha (勝率 100.0% / 5筆)"
     },
     {
         "name": "陸行之 (Andrew Lu)",
         "avatar": "https://ui-avatars.com/api/?name=AL&background=16a085&color=fff",
         "market": "TW",
         "type": "Semiconductor",
-        "tier": "Alpha",
-        "brierScore": "0.550",
+        "tier": "Inverse",
+        "brierScore": "0.595",
         "ece": "4%",
-        "viewpoint": "【2026.12.08 即時數據校準】先進製程代工護城河長期不變，但須持續追蹤美系雲端巨頭資本支出回收效率與關稅政策變數；目前台積電 ADR (340.8 美元) 折溢價 +5.4%，現貨 (2130.0 元) 距季線 -9.4%。",
+        "viewpoint": "【2026.12.09 即時數據校準】先進製程代工護城河長期不變，但須持續追蹤美系雲端巨頭資本支出回收效率與關稅政策變數；目前台積電 ADR (340.21 美元) 折溢價 +5.3%，現貨 (2130.0 元) 距季線 -9.6%。",
         "stocks": [
             "台積電 2330",
             "聯發科 2454"
         ],
-        "entryPoint": "台積電尚未站回季線 (2350.75)，嚴守資金控管、不急於左側接刀。｜🧬 RSI 追蹤中 (9筆 / 已結算4筆)",
+        "entryPoint": "台積電尚未站回季線 (2356.33)，嚴守資金控管、不急於左側接刀。｜🔻 RSI自動降級反指標 (實戰勝率 0.0% / 5筆)",
         "instMatch": 2,
-        "rsiBadge": "🧬 RSI 追蹤中 (9筆 / 已結算4筆)"
+        "rsiBadge": "🔻 RSI自動降級反指標 (實戰勝率 0.0% / 5筆)"
     },
     {
         "name": "林啟超 (國泰世華)",
         "avatar": "https://ui-avatars.com/api/?name=LC&background=2c3e50&color=fff",
         "market": "TW",
         "type": "Macro & FX",
-        "tier": "Core",
-        "brierScore": "0.111",
+        "tier": "Alpha",
+        "brierScore": "0.100",
         "ece": "4%",
-        "viewpoint": "【2026.12.08 即時數據校準】美元兌台幣位於 32.93、美債 10Y 殖利率 5.0%；強勢美元與高利率環境易引發外資匯出與台股波動，美元資產直接停泊超短債 (SGOV) 優於盲目換回低利台幣。",
+        "viewpoint": "【2026.12.09 即時數據校準】美元兌台幣位於 32.95、美債 10Y 殖利率 4.98%；強勢美元與高利率環境易引發外資匯出與台股波動，美元資產直接停泊超短債 (SGOV) 優於盲目換回低利台幣。",
         "stocks": [
             "SGOV",
             "台幣匯率",
             "兆豐金 2886"
         ],
-        "entryPoint": "高利率與強美元期間，原幣美元優先配置 SGOV 短債防禦，台股金融避開壽險債券風險。｜🧬 RSI 追蹤中 (9筆 / 已結算4筆)",
+        "entryPoint": "高利率與強美元期間，原幣美元優先配置 SGOV 短債防禦，台股金融避開壽險債券風險。｜🔺 RSI實戰晉升Alpha (勝率 100.0% / 5筆)",
         "instMatch": 5,
-        "rsiBadge": "🧬 RSI 追蹤中 (9筆 / 已結算4筆)"
+        "rsiBadge": "🔺 RSI實戰晉升Alpha (勝率 100.0% / 5筆)"
     },
     {
         "name": "財報狗",
         "avatar": "https://ui-avatars.com/api/?name=SD&background=d35400&color=fff",
         "market": "TW",
         "type": "Quant Screener",
-        "tier": "Core",
-        "brierScore": "0.128",
+        "tier": "Alpha",
+        "brierScore": "0.115",
         "ece": "5%",
-        "viewpoint": "【2026.12.08 即時數據校準】「三率三升（毛利率、營益率、淨利率同步成長）」是篩選好公司的基本功，但在台股大盤跌破季線的空頭格局下，仍必須嚴格配合 60MA 季線與 60 日 AVWAP 確認趨勢，避免賺了財報、賠了估值。",
+        "viewpoint": "【2026.12.09 即時數據校準】「三率三升（毛利率、營益率、淨利率同步成長）」是篩選好公司的基本功，但在台股大盤跌破季線的空頭格局下，仍必須嚴格配合 60MA 季線與 60 日 AVWAP 確認趨勢，避免賺了財報、賠了估值。",
         "stocks": [
             "2355 敬鵬",
             "台積電 2330",
             "兆豐金 2886"
         ],
-        "entryPoint": "基本面三率三升 ＋ 技術面站穩 20 週線與 60 日 AVWAP 缺一不可。｜🧬 RSI 追蹤中 (9筆 / 已結算4筆)",
+        "entryPoint": "基本面三率三升 ＋ 技術面站穩 20 週線與 60 日 AVWAP 缺一不可。｜🔺 RSI實戰晉升Alpha (勝率 100.0% / 5筆)",
         "instMatch": 4,
-        "rsiBadge": "🧬 RSI 追蹤中 (9筆 / 已結算4筆)"
+        "rsiBadge": "🔺 RSI實戰晉升Alpha (勝率 100.0% / 5筆)"
     },
     {
         "name": "程正樺 (Tenor Capital)",
         "avatar": "https://ui-avatars.com/api/?name=CH&background=27ae60&color=fff",
         "market": "TW",
         "type": "Supply Chain",
-        "tier": "Alpha",
-        "brierScore": "0.553",
+        "tier": "Inverse",
+        "brierScore": "0.597",
         "ece": "4%",
-        "viewpoint": "【2026.12.08 即時數據校準】硬體供應鏈須緊盯 AI 訂單真實消化進度與關稅轉嫁能力；目前台股大盤 (38976.81) 距季線 -12.3%，多數電子權值仍在均線下方，短線反彈先視為籌碼整理。",
+        "viewpoint": "【2026.12.09 即時數據校準】硬體供應鏈須緊盯 AI 訂單真實消化進度與關稅轉嫁能力；目前台股大盤 (38976.81) 距季線 -12.6%，多數電子權值仍在均線下方，短線反彈先視為籌碼整理。",
         "stocks": [
             "台積電 2330",
             "台達電 2308",
             "廣達 2382"
         ],
-        "entryPoint": "嚴守季線生命線，破線不攤平、站回才分批承接。｜🧬 RSI 追蹤中 (9筆 / 已結算4筆)",
+        "entryPoint": "嚴守季線生命線，破線不攤平、站回才分批承接。｜🔻 RSI自動降級反指標 (實戰勝率 0.0% / 5筆)",
         "instMatch": 2,
-        "rsiBadge": "🧬 RSI 追蹤中 (9筆 / 已結算4筆)"
+        "rsiBadge": "🔻 RSI自動降級反指標 (實戰勝率 0.0% / 5筆)"
     },
     {
         "name": "谷月涵 (QIC 寬量國際)",
         "avatar": "https://ui-avatars.com/api/?name=PK&background=7f8c8d&color=fff",
         "market": "TW",
         "type": "Foreign Capital Flow",
-        "tier": "Inverse",
-        "brierScore": "0.178",
+        "tier": "Alpha",
+        "brierScore": "0.160",
         "ece": "8%",
-        "viewpoint": "【2026.12.08 即時數據校準】外資動向高度受美元匯率 (32.93) 與美債殖利率 (5.0%) 牽動；在系統性波動期，高現金比例與防禦型配置是唯一保命符。",
+        "viewpoint": "【2026.12.09 即時數據校準】外資動向高度受美元匯率 (32.95) 與美債殖利率 (4.98%) 牽動；在系統性波動期，高現金比例與防禦型配置是唯一保命符。",
         "stocks": [
             "SGOV",
             "0050",
             "防禦型價值股"
         ],
-        "entryPoint": "保留高比例現金防禦，等待外資空單明顯收斂與大盤站回季線。｜🧬 RSI 追蹤中 (9筆 / 已結算4筆)",
+        "entryPoint": "保留高比例現金防禦，等待外資空單明顯收斂與大盤站回季線。｜🔺 RSI實戰晉升Alpha (勝率 100.0% / 5筆)",
         "instMatch": 3,
-        "rsiBadge": "🧬 RSI 追蹤中 (9筆 / 已結算4筆)"
+        "rsiBadge": "🔺 RSI實戰晉升Alpha (勝率 100.0% / 5筆)"
     },
     {
         "name": "郭哲榮",
@@ -278,16 +278,16 @@ const twInfluencersData = [
         "market": "TW",
         "type": "Retail Hype (反指標)",
         "tier": "Inverse",
-        "brierScore": "0.694",
+        "brierScore": "0.725",
         "ece": "15%",
-        "viewpoint": "【2026.12.08 反指標監控】市場名嘴在急跌時常高喊「報復性反彈、絕不殺低」。⚠️ 雙師提醒：目前台股距季線 -12.3%，切勿受情緒話術影響而盲目滿倉抄底。",
+        "viewpoint": "【2026.12.09 反指標監控】市場名嘴在急跌時常高喊「報復性反彈、絕不殺低」。⚠️ 雙師提醒：目前台股距季線 -12.6%，切勿受情緒話術影響而盲目滿倉抄底。",
         "stocks": [
             "0050",
             "台積電 2330"
         ],
-        "entryPoint": "反指標警示：不聽情緒喊單，一切以均線與停損紀律為準。｜🧬 RSI 追蹤中 (9筆 / 已結算4筆)",
+        "entryPoint": "反指標警示：不聽情緒喊單，一切以均線與停損紀律為準。｜🧬 RSI實戰驗證：勝率 0.0% (5筆結算)",
         "instMatch": 1,
-        "rsiBadge": "🧬 RSI 追蹤中 (9筆 / 已結算4筆)"
+        "rsiBadge": "🧬 RSI實戰驗證：勝率 0.0% (5筆結算)"
     }
 ];
 
