@@ -1,6 +1,6 @@
 {
   "engine": "KOL-RSI-ClosedLoop-v1",
-  "updated_at": "2026-12-10 22:22:58",
+  "updated_at": "2026-12-10 22:46:19",
   "total_predictions_logged": 176,
   "added_today": 0,
   "newly_settled_today": 0,
@@ -172,12 +172,6 @@
   "evolution_log": [
     {
       "date": "2026-12-09",
-      "kol": "郭明錤 (Ming-Chi Kuo)",
-      "action": "PROMOTE_TO_ALPHA",
-      "reason": "實戰勝率 100.0% (>=65%，樣本 5 筆)"
-    },
-    {
-      "date": "2026-12-09",
       "kol": "陸行之 (Andrew Lu)",
       "action": "DEMOTE_TO_INVERSE",
       "reason": "實戰勝率 0.0% (<40%，樣本 5 筆)"
@@ -207,64 +201,70 @@
       "reason": "實戰勝率 100.0% (>=65%，樣本 5 筆)"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "kol": "Cem Karsan (Kai Volatility)",
       "action": "DEMOTE_TO_INVERSE",
-      "reason": "實戰勝率 20.0% (<40%，樣本 5 筆)"
+      "reason": "實戰勝率 16.7% (<40%，樣本 6 筆)"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "kol": "Charlie McElligott (Nomura)",
       "action": "DEMOTE_TO_INVERSE",
-      "reason": "實戰勝率 20.0% (<40%，樣本 5 筆)"
+      "reason": "實戰勝率 33.3% (<40%，樣本 6 筆)"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "kol": "Dylan Patel (SemiAnalysis)",
       "action": "DEMOTE_TO_INVERSE",
-      "reason": "實戰勝率 20.0% (<40%，樣本 5 筆)"
+      "reason": "實戰勝率 16.7% (<40%，樣本 6 筆)"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "kol": "Tom Lee (Fundstrat)",
       "action": "DEMOTE_TO_INVERSE",
-      "reason": "實戰勝率 0.0% (<40%，樣本 5 筆)"
+      "reason": "實戰勝率 0.0% (<40%，樣本 6 筆)"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
+      "kol": "Jim Cramer",
+      "action": "PROMOTE_TO_ALPHA",
+      "reason": "實戰勝率 100.0% (>=65%，樣本 6 筆)"
+    },
+    {
+      "date": "2026-12-10",
       "kol": "郭明錤 (Ming-Chi Kuo)",
       "action": "PROMOTE_TO_ALPHA",
-      "reason": "實戰勝率 100.0% (>=65%，樣本 5 筆)"
+      "reason": "實戰勝率 100.0% (>=65%，樣本 6 筆)"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "kol": "陸行之 (Andrew Lu)",
       "action": "DEMOTE_TO_INVERSE",
-      "reason": "實戰勝率 0.0% (<40%，樣本 5 筆)"
+      "reason": "實戰勝率 0.0% (<40%，樣本 6 筆)"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "kol": "林啟超 (國泰世華)",
       "action": "PROMOTE_TO_ALPHA",
-      "reason": "實戰勝率 100.0% (>=65%，樣本 5 筆)"
+      "reason": "實戰勝率 100.0% (>=65%，樣本 6 筆)"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "kol": "財報狗",
       "action": "PROMOTE_TO_ALPHA",
-      "reason": "實戰勝率 100.0% (>=65%，樣本 5 筆)"
+      "reason": "實戰勝率 100.0% (>=65%，樣本 6 筆)"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "kol": "程正樺 (Tenor Capital)",
       "action": "DEMOTE_TO_INVERSE",
-      "reason": "實戰勝率 0.0% (<40%，樣本 5 筆)"
+      "reason": "實戰勝率 0.0% (<40%，樣本 6 筆)"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "kol": "谷月涵 (QIC 寬量國際)",
       "action": "PROMOTE_TO_ALPHA",
-      "reason": "實戰勝率 100.0% (>=65%，樣本 5 筆)"
+      "reason": "實戰勝率 100.0% (>=65%，樣本 6 筆)"
     },
     {
       "date": "2026-12-10",
