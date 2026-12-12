@@ -32,5 +32,5 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add alt_data.json script.js index.html
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update quant & KOL intelligence data" && git pull --rebase origin main && git push origin main)
+          git add alt_data.json script.js index.html kol_rsi_ledger.json
+          git diff --staged --quiet || (git commit -m "Auto-update quant & KOL intelligence data" && git pull --rebase --autostash origin main && git push origin main)
