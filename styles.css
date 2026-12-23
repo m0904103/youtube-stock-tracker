@@ -392,20 +392,23 @@ footer { text-align: center; padding: 40px 0; color: var(--text-muted); font-siz
 }
 .nlp-row {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
-    gap: 10px;
-    margin-bottom: 10px;
+    gap: 5px 10px;
+    margin-bottom: 12px;
 }
 .nlp-name {
     color: #ccd6f6;
     font-size: 0.85rem;
-    flex: 0 0 115px;
-    white-space: nowrap;
+    font-weight: 600;
+    flex: 1 1 auto;
+    min-width: 0;
 }
 .nlp-bar-container {
-    flex: 1;
-    min-width: 80px;
+    order: 3;
+    flex: 1 1 100%;
+    width: 100%;
     background: rgba(255, 255, 255, 0.1);
     height: 8px;
     border-radius: 4px;
@@ -417,11 +420,13 @@ footer { text-align: center; padding: 40px 0; color: var(--text-muted); font-siz
     transition: width 0.5s ease;
 }
 .nlp-score-label {
+    order: 2;
     font-size: 0.8rem;
-    min-width: 92px;
-    white-space: nowrap;
-    flex-shrink: 0;
+    font-weight: 700;
+    white-space: normal;
+    overflow-wrap: anywhere;
     text-align: right;
+    max-width: 100%;
 }
 
 .inst-badge { font-size: 0.8rem; padding: 4px 10px; border-radius: 8px; font-weight: 700; color: #fff; display: inline-flex; align-items: center; gap: 5px; }
