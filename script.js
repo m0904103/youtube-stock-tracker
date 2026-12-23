@@ -8,7 +8,7 @@ const usInfluencersData = [
         "tier": "Alpha",
         "brierScore": "0.192",
         "ece": "1%",
-        "viewpoint": "【2026.12.23 即時數據校準】暗池 DIX 為 44.4%、GEX 為 4.51B 美元；⚠️ NVDA 現價 134.93 美元已跌破 200 日年線 (198.75，乖離 -32.1%) 且遠低於 Zero-Gamma (176.93)，上方層層套牢皆為壓力，反彈勿誤判為鐵底。",
+        "viewpoint": "【2026.12.23 資料截止校準】暗池 DIX 為 44.4%、GEX 為 4.51B 美元；⚠️ NVDA 現價 134.93 美元已跌破 200 日年線 (198.75，乖離 -32.1%) 且遠低於 Zero-Gamma (176.93)，上方層層套牢皆為壓力，反彈勿誤判為鐵底。",
         "stocks": [
             "NVDA",
             "QQQ",
@@ -26,7 +26,7 @@ const usInfluencersData = [
         "tier": "Inverse",
         "brierScore": "0.551",
         "ece": "2%",
-        "viewpoint": "【2026.12.23 即時數據校準】VIX 回落至 17.35、SKEW 為 152.34；波動率收斂有利 Vanna/Charm 造市商買盤回流，支撐標普延續多頭節奏。",
+        "viewpoint": "【2026.12.23 資料截止校準】VIX 回落至 17.35、SKEW 為 152.34；波動率收斂有利 Vanna/Charm 造市商買盤回流，支撐標普延續多頭節奏。",
         "stocks": [
             "SPX",
             "VIX",
@@ -44,7 +44,7 @@ const usInfluencersData = [
         "tier": "Inverse",
         "brierScore": "0.532",
         "ece": "3%",
-        "viewpoint": "【2026.12.23 即時數據校準】⚠️ 標普 SPX (7318.07) 目前低於季線 (7481，-2.2%) 且跌破 CTA 長線觸發線 (7382，-0.9%)，趨勢量化基金轉向系統性減碼防守。",
+        "viewpoint": "【2026.12.23 資料截止校準】⚠️ 標普 SPX (7318.07) 目前低於季線 (7481，-2.2%) 且跌破 CTA 長線觸發線 (7382，-0.9%)，趨勢量化基金轉向系統性減碼防守。",
         "stocks": [
             "SGOV",
             "SPX",
@@ -62,7 +62,7 @@ const usInfluencersData = [
         "tier": "Alpha",
         "brierScore": "0.029",
         "ece": "3%",
-        "viewpoint": "【2026.12.23 即時數據校準】美債 10 年期殖利率高居 5.01%，無風險短債 (SGOV 100.3) 即可提供具吸引力的防禦收益；在信用利差與估值重新定價期，核心原則仍是「零槓桿、保本優先，絕不在黎明前因槓桿倒下」。",
+        "viewpoint": "【2026.12.23 資料截止校準】美債 10 年期殖利率高居 5.01%，無風險短債 (SGOV 100.3) 即可提供具吸引力的防禦收益；在信用利差與估值重新定價期，核心原則仍是「零槓桿、保本優先，絕不在黎明前因槓桿倒下」。",
         "stocks": [
             "SGOV",
             "PGR",
@@ -80,7 +80,7 @@ const usInfluencersData = [
         "tier": "Alpha",
         "brierScore": "0.026",
         "ece": "2%",
-        "viewpoint": "【2026.12.23 即時數據校準】美債 10 年殖利率 5.01% 壓抑高估值科技股本益比，大資金正從「高資本支出燒錢股」輪動至「高自由現金流、具定價權與防禦屬性」標的；紀律上永遠先保本、等趨勢明朗再重押。",
+        "viewpoint": "【2026.12.23 資料截止校準】美債 10 年殖利率 5.01% 壓抑高估值科技股本益比，大資金正從「高資本支出燒錢股」輪動至「高自由現金流、具定價權與防禦屬性」標的；紀律上永遠先保本、等趨勢明朗再重押。",
         "stocks": [
             "SGOV",
             "LLY",
@@ -98,7 +98,7 @@ const usInfluencersData = [
         "tier": "Inverse",
         "brierScore": "0.598",
         "ece": "2%",
-        "viewpoint": "【2026.12.23 即時數據校準】長期 AI 算力與先進製程基本面具結構性需求，但短線股價反映估值修正（TSM 現價 347.09 距季線 -12.2%、NVDA 現價 134.93 距年線 -32.1%）；基本面研究與技術面進場必須分開執行。",
+        "viewpoint": "【2026.12.23 資料截止校準】長期 AI 算力與先進製程基本面具結構性需求，但短線股價反映估值修正（TSM 現價 347.09 距季線 -12.2%、NVDA 現價 134.93 距年線 -32.1%）；基本面研究與技術面進場必須分開執行。",
         "stocks": [
             "TSM",
             "NVDA",
@@ -173,7 +173,7 @@ const twInfluencersData = [
         "tier": "Core",
         "brierScore": "0.270",
         "ece": "3%",
-        "viewpoint": "【2026.12.23 即時數據校準】AI 伺服器與先進製程長線供應鏈能見度仍在，但台股加權 (37271.13，距季線 -13.3%) 與台積電 (2065.0 元，距季線 -9.7%) 目前仍處季線下方修正整理，基本面好不等於短線能抄底，須防外資提款賣壓。",
+        "viewpoint": "【2026.12.23 資料截止校準】AI 伺服器與先進製程長線供應鏈能見度仍在，但台股加權 (37271.13，距季線 -13.3%) 與台積電 (2065.0 元，距季線 -9.7%) 目前仍處季線下方修正整理，基本面好不等於短線能抄底，須防外資提款賣壓。",
         "stocks": [
             "台積電 2330",
             "鴻海 2317",
@@ -191,7 +191,7 @@ const twInfluencersData = [
         "tier": "Inverse",
         "brierScore": "0.605",
         "ece": "4%",
-        "viewpoint": "【2026.12.23 即時數據校準】先進製程代工護城河長期不變，但須持續追蹤美系雲端巨頭資本支出回收效率與關稅政策變數；目前台積電 ADR (347.09 美元) 折溢價 +11.4%，現貨 (2065.0 元) 距季線 -9.7%。",
+        "viewpoint": "【2026.12.23 資料截止校準】先進製程代工護城河長期不變，但須持續追蹤美系雲端巨頭資本支出回收效率與關稅政策變數；目前台積電 ADR (347.09 美元) 折溢價 +11.4%，現貨 (2065.0 元) 距季線 -9.7%。",
         "stocks": [
             "台積電 2330",
             "聯發科 2454"
@@ -208,7 +208,7 @@ const twInfluencersData = [
         "tier": "Alpha",
         "brierScore": "0.036",
         "ece": "4%",
-        "viewpoint": "【2026.12.23 即時數據校準】美元兌台幣位於 33.13、美債 10Y 殖利率 5.01%；強勢美元與高利率環境易引發外資匯出與台股波動，美元資產直接停泊超短債 (SGOV) 優於盲目換回低利台幣。",
+        "viewpoint": "【2026.12.23 資料截止校準】美元兌台幣位於 33.13、美債 10Y 殖利率 5.01%；強勢美元與高利率環境易引發外資匯出與台股波動，美元資產直接停泊超短債 (SGOV) 優於盲目換回低利台幣。",
         "stocks": [
             "SGOV",
             "台幣匯率",
@@ -226,7 +226,7 @@ const twInfluencersData = [
         "tier": "Core",
         "brierScore": "0.291",
         "ece": "5%",
-        "viewpoint": "【2026.12.23 即時數據校準】「三率三升（毛利率、營益率、淨利率同步成長）」是篩選好公司的基本功，但在台股大盤跌破季線的空頭格局下，仍必須嚴格配合 60MA 季線與 60 日 AVWAP 確認趨勢，避免賺了財報、賠了估值。",
+        "viewpoint": "【2026.12.23 資料截止校準】「三率三升（毛利率、營益率、淨利率同步成長）」是篩選好公司的基本功，但在台股大盤跌破季線的空頭格局下，仍必須嚴格配合 60MA 季線與 60 日 AVWAP 確認趨勢，避免賺了財報、賠了估值。",
         "stocks": [
             "2355 敬鵬",
             "台積電 2330",
@@ -244,7 +244,7 @@ const twInfluencersData = [
         "tier": "Inverse",
         "brierScore": "0.606",
         "ece": "4%",
-        "viewpoint": "【2026.12.23 即時數據校準】硬體供應鏈須緊盯 AI 訂單真實消化進度與關稅轉嫁能力；目前台股大盤 (37271.13) 距季線 -13.3%，多數電子權值仍在均線下方，短線反彈先視為籌碼整理。",
+        "viewpoint": "【2026.12.23 資料截止校準】硬體供應鏈須緊盯 AI 訂單真實消化進度與關稅轉嫁能力；目前台股大盤 (37271.13) 距季線 -13.3%，多數電子權值仍在均線下方，短線反彈先視為籌碼整理。",
         "stocks": [
             "台積電 2330",
             "台達電 2308",
@@ -262,7 +262,7 @@ const twInfluencersData = [
         "tier": "Inverse",
         "brierScore": "0.307",
         "ece": "8%",
-        "viewpoint": "【2026.12.23 即時數據校準】外資動向高度受美元匯率 (33.13) 與美債殖利率 (5.01%) 牽動；在系統性波動期，高現金比例與防禦型配置是唯一保命符。",
+        "viewpoint": "【2026.12.23 資料截止校準】外資動向高度受美元匯率 (33.13) 與美債殖利率 (5.01%) 牽動；在系統性波動期，高現金比例與防禦型配置是唯一保命符。",
         "stocks": [
             "SGOV",
             "0050",
@@ -471,9 +471,20 @@ async function fetchAltData() {
         }
 
 
-        // 渲染 NLP
+        // 渲染 NLP（附 0-100 情緒量尺圖形條）
         const nlpContainer = document.getElementById('q-nlp-container');
-        let nlpHTML = '';
+        let nlpHTML = `
+            <div style="margin-bottom:12px; padding:8px 10px; border-radius:8px; background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.08);">
+                <div style="height:8px; width:100%; border-radius:999px; background:linear-gradient(90deg, #ef4444 0%, #f59e0b 50%, #10b981 100%); position:relative;">
+                    <span style="position:absolute; left:50%; top:-2px; width:2px; height:12px; background:#fff; opacity:0.8;"></span>
+                </div>
+                <div style="display:flex; justify-content:space-between; font-size:0.72rem; color:#94a3b8; margin-top:5px;">
+                    <span>0 極度恐慌</span>
+                    <span>50 中性</span>
+                    <span>100 極度貪婪</span>
+                </div>
+            </div>
+        `;
         data.nlp_sentiment.retail_forums.forEach(f => {
             nlpHTML += `
                 <div class="nlp-row">
@@ -827,7 +838,7 @@ function copyQuoteToClipboard(name) {
 💬 最新觀點：${kol.viewpoint}
 🎯 建議買點：${kol.entryPoint}
 
-🔗 系統即時監控面板：https://m0904103.github.io/youtube-stock-tracker/`;
+🔗 系統輿情監控面板：https://m0904103.github.io/youtube-stock-tracker/`;
 
     navigator.clipboard.writeText(formattedText).then(() => {
         alert(`✅ 已成功複製【${kol.name}】的最新觀點至剪貼簿！可直接貼上分享至 LINE / PTT / X。`);

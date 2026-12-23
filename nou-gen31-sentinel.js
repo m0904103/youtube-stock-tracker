@@ -91,7 +91,7 @@
     const sc = mg.supply_chain_tariff_audit || {};
 
     const oi = typeof txf.foreign_txf_net_oi === 'number' ? txf.foreign_txf_net_oi : null;
-    const reg = REGIME_ZH[mg.macro_regime] || { label: '🟡 總經即時監控中', color: '#ffb800' };
+    const reg = REGIME_ZH[mg.macro_regime] || { label: '🟡 總經監控中', color: '#ffb800' };
     const macroColor = (mg.macro_stress_score ?? 50) >= 75 ? '#ff3366' : (mg.macro_stress_score ?? 50) >= 55 ? '#ffb800' : '#00ff88';
     const liqColor = (ml.liquidity_stress_score ?? 50) >= 70 ? '#ff3366' : (ml.liquidity_stress_score ?? 50) >= 45 ? '#ffb800' : '#00ff88';
     const breadthColor = (fatTail.below_ma60_breadth_pct ?? 50) >= 70 ? '#ff3366' : (fatTail.below_ma60_breadth_pct ?? 50) >= 50 ? '#ffb800' : '#00ff88';

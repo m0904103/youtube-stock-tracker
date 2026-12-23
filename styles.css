@@ -394,19 +394,21 @@ footer { text-align: center; padding: 40px 0; color: var(--text-muted); font-siz
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 8px;
+    gap: 10px;
+    margin-bottom: 10px;
 }
 .nlp-name {
     color: #ccd6f6;
-    font-size: 0.9rem;
-    flex: 1;
+    font-size: 0.85rem;
+    flex: 0 0 115px;
+    white-space: nowrap;
 }
 .nlp-bar-container {
-    flex: 2;
+    flex: 1;
+    min-width: 80px;
     background: rgba(255, 255, 255, 0.1);
     height: 8px;
     border-radius: 4px;
-    margin: 0 10px;
     overflow: hidden;
 }
 .nlp-bar-fill {
@@ -416,7 +418,9 @@ footer { text-align: center; padding: 40px 0; color: var(--text-muted); font-siz
 }
 .nlp-score-label {
     font-size: 0.8rem;
-    min-width: 80px;
+    min-width: 92px;
+    white-space: nowrap;
+    flex-shrink: 0;
     text-align: right;
 }
 
