@@ -309,17 +309,29 @@ function renderGrid(containerId, data) {
             `<span class="stock-tag">${stock}</span>`
         ).join('');
 
+        const vpText = influencer.viewpoint || '';
+        const epText = influencer.entryPoint || '';
+        const needVpToggle = vpText.length > 90;
+        const needEpToggle = epText.length > 90;
+        const rsiHtml = influencer.rsiBadge
+            ? `<span class="badge badge-rsi" style="font-size:0.72rem; padding:3px 8px; border-radius:6px; font-weight:bold; background:rgba(16,185,129,0.12); color:#6ee7b7; border:1px solid rgba(16,185,129,0.35);">${influencer.rsiBadge}</span>`
+            : '';
+
         card.innerHTML = `
-            <div class="card-header" style="display:flex; justify-content:space-between; align-items:center;">
+            <div class="card-header" style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px;">
                 <div>
                     <div class="influencer-name">${influencer.name}</div>
                     <div class="influencer-style">${influencer.type || ''}</div>
                 </div>
-                <span class="badge badge-${tier.toLowerCase()}" style="font-size:0.75rem; padding:3px 8px; border-radius:6px; font-weight:bold; background:rgba(255,255,255,0.1); color:#38bdf8;">${tier}</span>
+                <div style="display:flex; flex-direction:column; align-items:flex-end; gap:4px; flex-shrink:0;">
+                    <span class="badge badge-${tier.toLowerCase()}" style="font-size:0.75rem; padding:3px 8px; border-radius:6px; font-weight:bold; background:rgba(255,255,255,0.1); color:#38bdf8;" title="人工分類標籤（非自動升降級）">人工: ${tier}</span>
+                    ${rsiHtml}
+                </div>
             </div>
             
             <div class="section-title">最新觀點 </div>
-            <p>${influencer.viewpoint}</p>
+            <p class="${needVpToggle ? 'clamped-text' : ''}">${vpText}</p>
+            ${needVpToggle ? `<button type="button" class="btn-expand-text" onclick="const p=this.previousElementSibling; const c=p.classList.toggle('clamped-text'); this.textContent=c?'展開全文 ▾':'收合 ▴';">展開全文 ▾</button>` : ''}
 
             <div class="section-title">關注標的</div>
             <div class="stock-list">
@@ -327,7 +339,8 @@ function renderGrid(containerId, data) {
             </div>
 
             <div class="section-title">操作與買入點位</div>
-            <p>${influencer.entryPoint}</p>
+            <p class="${needEpToggle ? 'clamped-text' : ''}">${epText}</p>
+            ${needEpToggle ? `<button type="button" class="btn-expand-text" onclick="const p=this.previousElementSibling; const c=p.classList.toggle('clamped-text'); this.textContent=c?'展開全文 ▾':'收合 ▴';">展開全文 ▾</button>` : ''}
 
             <button class="btn-copy-quote" onclick="copyQuoteToClipboard('${influencer.name.replace(/'/g, "\\'")}')">
                 📋 複製觀點
@@ -391,7 +404,16 @@ async function fetchAltData() {
         const data = await response.json();
         window.altData = data;
         
-        document.getElementById('alt-last-updated').textContent = `更新時間: ${data.last_updated}`;
+        const altEl = document.getElementById('alt-last-updated');
+        if (altEl) {
+            const rawAltTs = data.last_updated || '';
+            const altDate = new Date(String(rawAltTs).trim().replace(' ', 'T') + '+08:00');
+            const altAgeH = !Number.isNaN(altDate.getTime()) ? (Date.now() - altDate.getTime()) / 3600000 : 999;
+            const altDays = Math.floor(altAgeH / 24);
+            const staleTag = altAgeH > 24 ? ` ⚠️ 資料已過期 (${altDays >= 1 ? altDays + '天前' : Math.round(altAgeH) + '小時前'})` : '';
+            altEl.textContent = `另類數據截止: ${rawAltTs} (UTC+8 台北時間)${staleTag}`;
+            if (altAgeH > 24) altEl.style.color = '#fbbf24';
+        }
         
         // 渲染 DIX & GEX
         document.getElementById('q-dix-val').textContent = data.derivatives.dix.value + '%';
@@ -419,6 +441,10 @@ async function fetchAltData() {
             const spx = data.derivatives.liquidity_levels.current_spx;
             const cta = data.derivatives.liquidity_levels.cta_sell_trigger;
             const flip = data.derivatives.liquidity_levels.gamma_flip;
+            const ctaLbl = document.getElementById('q-liq-cta-label');
+            const flipLbl = document.getElementById('q-liq-flip-label');
+            if (ctaLbl) ctaLbl.textContent = `SPX 大盤 CTA 拋售 (${cta})`;
+            if (flipLbl) flipLbl.textContent = `SPX 大盤 Gamma Flip (${flip})`;
             let pct = 50 + (spx - flip) / 20; 
             if (pct > 100) pct = 100;
             if (pct < 0) pct = 0;
@@ -505,8 +531,7 @@ document.addEventListener('DOMContentLoaded', () => {
         switchTab('us');
     }
 
-    // 延遲一秒後自動彈出 Top 5 熱議警示視窗
-    setTimeout(showTopStocks, 1000);
+    // 不自動彈窗遮擋主頁（改由右下角 🏆 按鈕手動開啟戰情雷達）
 });
 
 // 計算排行邏輯 (支援過濾)
@@ -733,8 +758,8 @@ function updateGexDisplay() {
     if (!priceInput) return;
 
     const currentPrice = parseFloat(priceInput.value) || 0;
-    const zeroGammaPrice = 195.86;
-    const sma200Price = 172.50;
+    const zeroGammaPrice = 176.93;
+    const sma200Price = 198.75;
 
     const statusText = document.getElementById("gexStatusText");
     const statusBox = document.getElementById("gexStatusBox");
@@ -742,18 +767,18 @@ function updateGexDisplay() {
 
     if (!statusText || !statusBox || !progressBar) return;
 
-    const minPrice = 150;
-    const maxPrice = 230;
+    const minPrice = 120;
+    const maxPrice = 240;
     let percentage = ((currentPrice - minPrice) / (maxPrice - minPrice)) * 100;
     percentage = Math.max(0, Math.min(100, percentage));
 
     progressBar.style.width = `${percentage}%`;
 
-    if (currentPrice > zeroGammaPrice) {
-        statusText.textContent = `Long Gamma (波動抑制安全區 - 造市商高賣低買)`;
+    if (currentPrice >= sma200Price) {
+        statusText.textContent = `Long Gamma + 站穩 200 SMA (波動抑制安全區)`;
         statusBox.className = "status-indicator-box status-long-gamma";
         progressBar.style.backgroundColor = "#10b981";
-    } else if (currentPrice > sma200Price) {
+    } else if (currentPrice > zeroGammaPrice) {
         statusText.textContent = `Short Gamma (踩踏危險區 - 造市商追跌拋售)`;
         statusBox.className = "status-indicator-box status-short-gamma";
         progressBar.style.backgroundColor = "#f59e0b";

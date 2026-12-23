@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>拾人牙慧 👁️ 股市輿情監控系統</title>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=4">
+    <link rel="stylesheet" href="styles.css?v=20261223_1510">
 </head>
 <body>
     <div class="background-animation">
@@ -26,7 +26,7 @@
             <p class="subtitle">
                 2026.12
                 <span id="last-updated" style="display:inline-block; margin-left:15px; font-size:0.85rem; color:#00f0ff; background: rgba(0, 240, 255, 0.1); padding: 4px 10px; border-radius: 6px; border: 1px solid rgba(0, 240, 255, 0.3); vertical-align: middle;">
-                    ⏱ 最後自動更新: 2026-12-23 14:25 (空頭防禦警戒・均線真實校準版)</span>
+                    ⏱ 資料截止: 2026-12-23 14:25 (UTC+8 台北時間｜歷史校準快照)</span>
             </p>
             <p id="page-desc">US Market Sentiment Radar - 匯聚傳奇巨鯨與華爾街權威的第一手洞察</p>
         </div>
@@ -185,11 +185,11 @@
               <!-- GEX 卡片 -->
               <div class="quant-card gex-simulator-card">
                 <div class="card-header" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
-                  <h3 style="font-size: 1.1rem; color: #fff;">⚡ NVDA Gamma 翻轉與 CTA 清算風險即時模擬器</h3>
-                  <span class="live-badge" style="background: rgba(0, 240, 255, 0.2); color: #00f0ff; font-size: 0.75rem; padding: 2px 8px; border-radius: 4px; border: 1px solid #00f0ff;">LIVE QUANT</span>
+                  <h3 style="font-size: 1.1rem; color: #fff;">⚡ NVDA Gamma 翻轉與個股 CTA 風險情境模擬器</h3>
+                  <span class="live-badge" style="background: rgba(0, 240, 255, 0.2); color: #00f0ff; font-size: 0.75rem; padding: 2px 8px; border-radius: 4px; border: 1px solid #00f0ff;">SCENARIO SIM</span>
                 </div>
                 <div class="calculator-inputs">
-                  <label for="nvdaPriceInput" style="color: #ccd6f6; font-size: 0.9rem;">輸入 NVDA 當前現貨價 ($):</label>
+                  <label for="nvdaPriceInput" style="color: #ccd6f6; font-size: 0.9rem;">輸入 NVDA 模擬現貨價 ($):</label>
                   <input type="number" id="nvdaPriceInput" value="134.93" step="0.5" min="100" max="300">
                 </div>
                 <div class="gex-status-display">
@@ -197,17 +197,17 @@
                     <span class="status-title">當前 Gamma 狀態：</span>
                     <span class="status-value" id="gexStatusText">計算中...</span>
                   </div>
-                  <!-- 動態進度條 -->
+                  <!-- 動態進度條 ($120 ~ $240 統一刻度) -->
                   <div class="progress-bar-container">
                     <div class="progress-bar-fill" id="gexProgressBar"></div>
-                    <div class="marker zero-gamma-marker" style="left: 65%;" title="Zero-Gamma $195.86"></div>
-                    <div class="marker sma200-marker" style="left: 35%;" title="200 SMA $172.50"></div>
+                    <div class="marker zero-gamma-marker" style="left: 47.4%;" title="Zero-Gamma $176.93"></div>
+                    <div class="marker sma200-marker" style="left: 65.6%;" title="200 SMA $198.75"></div>
                   </div>
                   <div class="progress-bar-labels">
-                    <span>$150 (CTA 拋售區)</span>
-                    <span class="marker-label red-text">200 SMA: $198.75</span>
+                    <span>$120 (NVDA 個股 CTA 拋售區)</span>
                     <span class="marker-label orange-text">Zero Gamma: $176.93</span>
-                    <span>$230 (Long Gamma)</span>
+                    <span class="marker-label red-text">200 SMA: $198.75</span>
+                    <span>$240 (Long Gamma)</span>
                   </div>
                 </div>
               </div>
@@ -248,7 +248,7 @@
                 <!-- 情緒壓力表 -->
                 <div class="quant-card">
                     <h3>🌡️ 多空情緒壓力表 (Bull/Bear Gauge)</h3>
-                    <p class="quant-desc">NLP 深度解析論壇情緒與宏觀信心，捕捉散戶從眾背離點。</p>
+                    <p class="quant-desc">NLP 深度解析論壇情緒與宏觀信心（量尺：0 極度恐慌 / 50 中性 / 100 極度貪婪）。</p>
                     <div id="q-nlp-container">
                         <!-- 動態插入 NLP 情緒列 -->
                     </div>
@@ -281,13 +281,13 @@
 
                 <!-- 流動性防線生死線 -->
                 <div class="quant-card">
-                    <h3>⚠️ 流動性防線 (Liquidity Levels)</h3>
-                    <p class="quant-desc">當前標普與造市商 Gamma 翻轉點及 CTA 拋售閾值的距離。</p>
+                    <h3>⚠️ 大盤流動性防線 (SPX Liquidity Levels)</h3>
+                    <p class="quant-desc">S&amp;P 500 指數（非個股價位）與大盤 Gamma 翻轉點及 CTA 拋售觸發線之距離。</p>
                     <div style="margin: 15px 0;">
-                        <div style="display: flex; justify-content: space-between; font-size: 0.85rem; color: #ccd6f6; margin-bottom: 5px;">
-                            <span>CTA 拋售 (7250)</span>
-                            <span>Gamma Flip (7471)</span>
-                            <span>目前位置</span>
+                        <div style="display: flex; justify-content: space-between; font-size: 0.8rem; color: #ccd6f6; margin-bottom: 5px; gap: 6px; flex-wrap: wrap;">
+                            <span id="q-liq-cta-label">SPX 大盤 CTA 拋售 (7374)</span>
+                            <span id="q-liq-flip-label">SPX 大盤 Gamma Flip (7542)</span>
+                            <span>目前 SPX 位置</span>
                         </div>
                         <div class="progress-bar-bg" style="width: 100%; height: 12px; background: rgba(255, 255, 255, 0.1); border-radius: 6px; position: relative;">
                             <div id="q-liq-fill" style="position: absolute; left: 0; top: 0; height: 100%; width: 0%; background: linear-gradient(90deg, #e74c3c, #f39c12, #2ecc71); border-radius: 6px; transition: width 1s;"></div>
@@ -403,7 +403,7 @@
     <!-- Floating Action Button -->
     <button id="fab-top" class="fab" onclick="showFabAction()">🏆</button>
 
-    <script src="script.js?v=20261223_1425"></script>
-    <script src="nou-gen31-sentinel.js?v=20261127_1848"></script>
+    <script src="script.js?v=20261223_1510"></script>
+    <script src="nou-gen31-sentinel.js?v=20261223_1510"></script>
 </body>
 </html>

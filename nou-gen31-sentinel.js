@@ -53,6 +53,22 @@
     `;
   }
 
+  function formatFreshness(tsStr) {
+    if (!tsStr) return { text: '--', stale: true, days: null, badge: ' ⚠️ 無時間戳' };
+    const norm = String(tsStr).trim().replace(' ', 'T') + '+08:00';
+    const d = new Date(norm);
+    if (Number.isNaN(d.getTime())) return { text: `${tsStr} (UTC+8)`, stale: false, days: 0, badge: '' };
+    const ageHours = (Date.now() - d.getTime()) / 3600000;
+    const days = Math.floor(ageHours / 24);
+    const stale = ageHours > 24;
+    return {
+      text: `${tsStr} (UTC+8 台北時間)`,
+      stale,
+      days,
+      badge: stale ? ` ⚠️ 資料已過期 (${days >= 1 ? days + '天前' : Math.round(ageHours) + '小時前'})` : '（24H內有效）',
+    };
+  }
+
   let latestData = null;
   let kolRsiData = null;
 
@@ -86,10 +102,16 @@
     const twLeaders = (fe.robust_leaders_above_ma60?.TW || []).slice(0, 4);
     const usLeaders = (fe.robust_leaders_above_ma60?.US || []).slice(0, 4);
 
-    // 同步更新頁首時間戳記，避免停留舊日期
+    // 同步統一頁首時間戳記，標註時區與過期警示（不假裝即時）
     const lastUpdEl = document.getElementById('last-updated');
     if (lastUpdEl && latestData.updated_at) {
-      lastUpdEl.textContent = `⏱ Gen 31 即時同步: ${latestData.updated_at}（空大六引擎排雷濾網已啟動）`;
+      const f = formatFreshness(latestData.updated_at);
+      lastUpdEl.textContent = `⏱ 資料截止: ${f.text}${f.badge}`;
+      if (f.stale) {
+        lastUpdEl.style.color = '#fbbf24';
+        lastUpdEl.style.borderColor = 'rgba(245, 158, 11, 0.5)';
+        lastUpdEl.style.background = 'rgba(245, 158, 11, 0.14)';
+      }
     }
 
     const proHtml = mode === 'pro' ? `
@@ -185,14 +207,20 @@
           <strong style="color:#ffb800;">⚠️ 拾人牙慧防追高鐵律：</strong>${esc(mg.action_note || '看名嘴觀點前先確認站穩季線與財報無雷，嚴守現金底線！')}
         </div>
 
-        ${kolRsiData ? `
+        ${kolRsiData ? (() => {
+          const totalLogged = Number(kolRsiData.total_predictions_logged || 0);
+          const settled5d = Number(kolRsiData.settled_5d_count || 0);
+          const pending5d = Math.max(0, totalLogged - settled5d);
+          const kf = formatFreshness(kolRsiData.updated_at);
+          return `
         <div style="margin-top:10px;padding:10px 12px;border-radius:10px;background:rgba(0,240,255,0.08);border:1px solid rgba(0,240,255,0.28);font-size:12.5px;color:#e0f2fe;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;">
           <div>
-            <strong style="color:#38bdf8;">🧬 KOL RSI 自我遞迴對帳閉環（已啟動）：</strong>
-            累計追蹤 <strong>${esc(kolRsiData.total_predictions_logged)}</strong> 筆喊盤（5D 結算 <strong>${esc(kolRsiData.settled_5d_count)}</strong> / 20D 結算 <strong>${esc(kolRsiData.settled_20d_count)}</strong>）· 滿 ${esc(kolRsiData.auto_promotion_min_samples || 5)} 筆自動貝氏更新 Brier Score 與升降級（勝率 &lt;40% 降反指標）
+            <strong style="color:#38bdf8;">🧬 KOL RSI 自我遞迴對帳閉環：</strong>
+            累計追蹤 <strong>${esc(totalLogged)}</strong> 筆喊盤（5D 已結算 <strong>${esc(settled5d)}</strong> 筆 ＋ 未滿 5 日待結算 <strong>${esc(pending5d)}</strong> 筆；20D 已結算 <strong>${esc(kolRsiData.settled_20d_count)}</strong> 筆）· 滿 ${esc(kolRsiData.auto_promotion_min_samples || 5)} 筆自動更新勝率與升降級（勝率 &lt;40% 降反指標，與人工分類分開標示）
           </div>
-          <span style="color:#94a3b8;font-family:monospace;font-size:11.5px;">對帳時間 ${esc(kolRsiData.updated_at)}</span>
-        </div>` : ''}
+          <span style="color:${kf.stale ? '#fbbf24' : '#94a3b8'};font-family:monospace;font-size:11.5px;">對帳截止 ${esc(kf.text)}${esc(kf.badge)}</span>
+        </div>`;
+        })() : ''}
 
         ${proHtml}
       </section>
