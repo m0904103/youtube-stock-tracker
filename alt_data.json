@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-28 15:14:50",
+    "last_updated": "2026-12-28 23:21:17",
     "derivatives": {
         "date": "2026-12-24",
         "dix": {
@@ -9,15 +9,15 @@
         },
         "tail_risk": {
             "skew": 152.37,
-            "vix": 14.82,
+            "vix": 16.63,
             "status": "恐慌溢價溫和・風險可控",
             "color": "#2ecc71"
         },
         "liquidity_levels": {
-            "current_spx": 7430.93,
-            "gamma_flip": 7466,
-            "cta_sell_trigger": 7391,
-            "status": "跌破季線 (7466)・回測 CTA 觸發線 (7391)・嚴控倉位",
+            "current_spx": 7405.76,
+            "gamma_flip": 7462,
+            "cta_sell_trigger": 7395,
+            "status": "跌破季線 (7462)・回測 CTA 觸發線 (7395)・嚴控倉位",
             "color": "#f39c12"
         },
         "sector_rotation": {
@@ -49,7 +49,7 @@
             {
                 "name": "Reddit r/stocks (美股)",
                 "score": 40,
-                "label": "高波動多空拉鋸 | VIX=14.82、10Y美債=5.03%，慎防空頭反彈追高",
+                "label": "高波動多空拉鋸 | VIX=16.63、10Y美債=5.03%，慎防空頭反彈追高",
                 "color": "#f39c12"
             },
             {
@@ -61,7 +61,7 @@
         ],
         "macro_confidence": {
             "score": 35,
-            "label": "防守優先：美債10Y 5.03% ＋ VIX 14.82，嚴守高現金與均線紀律"
+            "label": "防守優先：美債10Y 5.03% ＋ VIX 16.63，嚴守高現金與均線紀律"
         }
     },
     "alt_fundamentals": [
@@ -77,14 +77,14 @@
             "sector": "AI 數據中心算力",
             "signal": "200日年線與 Zero-Gamma 趨勢監控",
             "probability": "警戒觀望",
-            "description": "NVDA 現價 141.83 美元已跌破 200MA (198.07，乖離 -28.4%)，屬空方控盤禁區，未站回均線前嚴禁左側接刀；Zero-Gamma 參考位 172.61 美元。"
+            "description": "NVDA 現價 140.19 美元已跌破 200MA (197.85，乖離 -29.1%)，屬空方控盤禁區，未站回均線前嚴禁左側接刀；Zero-Gamma 參考位 171.15 美元。"
         },
         {
             "ticker": "TSM / 2330.TW",
             "sector": "先進製程權值核心",
-            "signal": "ADR 溢價 (+8.6%) 與季線位置檢核",
+            "signal": "ADR 溢價 (+7.4%) 與季線位置檢核",
             "probability": "等待站回季線",
-            "description": "TSM ADR (348.11 美元，距季線 -10.8%) 與台股 2330 (2120.0 元，距季線 -6.8%) 仍處季線下方整理，短線反彈以壓力視之；ADR 折溢價目前為 +8.6%（匯率 33.07）。"
+            "description": "TSM ADR (344.31 美元，距季線 -11.3%) 與台股 2330 (2120.0 元，距季線 -6.8%) 仍處季線下方整理，短線反彈以壓力視之；ADR 折溢價目前為 +7.4%（匯率 33.05）。"
         },
         {
             "ticker": "PGR / LLY",
