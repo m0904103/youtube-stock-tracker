@@ -1,6 +1,6 @@
 {
   "engine": "KOL-RSI-ClosedLoop-v1",
-  "updated_at": "2026-12-29 15:34:51",
+  "updated_at": "2026-12-29 22:24:08",
   "total_predictions_logged": 480,
   "added_today": 0,
   "newly_settled_today": 0,
@@ -170,36 +170,6 @@
     }
   },
   "evolution_log": [
-    {
-      "date": "2026-12-25",
-      "kol": "Tom Lee (Fundstrat)",
-      "action": "DEMOTE_TO_INVERSE",
-      "reason": "實戰勝率 33.3% (<40%，樣本 27 筆)"
-    },
-    {
-      "date": "2026-12-25",
-      "kol": "陸行之 (Andrew Lu)",
-      "action": "DEMOTE_TO_INVERSE",
-      "reason": "實戰勝率 29.6% (<40%，樣本 27 筆)"
-    },
-    {
-      "date": "2026-12-25",
-      "kol": "林啟超 (國泰世華)",
-      "action": "PROMOTE_TO_ALPHA",
-      "reason": "實戰勝率 100.0% (>=65%，樣本 27 筆)"
-    },
-    {
-      "date": "2026-12-25",
-      "kol": "程正樺 (Tenor Capital)",
-      "action": "DEMOTE_TO_INVERSE",
-      "reason": "實戰勝率 29.6% (<40%，樣本 27 筆)"
-    },
-    {
-      "date": "2026-12-25",
-      "kol": "Charlie McElligott (Nomura)",
-      "action": "DEMOTE_TO_INVERSE",
-      "reason": "實戰勝率 33.3% (<40%，樣本 27 筆)"
-    },
     {
       "date": "2026-12-25",
       "kol": "Dylan Patel (SemiAnalysis)",
@@ -439,6 +409,36 @@
       "kol": "程正樺 (Tenor Capital)",
       "action": "DEMOTE_TO_INVERSE",
       "reason": "實戰勝率 27.3% (<40%，樣本 33 筆)"
+    },
+    {
+      "date": "2026-12-29",
+      "kol": "Charlie McElligott (Nomura)",
+      "action": "DEMOTE_TO_INVERSE",
+      "reason": "實戰勝率 25.7% (<40%，樣本 35 筆)"
+    },
+    {
+      "date": "2026-12-29",
+      "kol": "Dylan Patel (SemiAnalysis)",
+      "action": "DEMOTE_TO_INVERSE",
+      "reason": "實戰勝率 31.4% (<40%，樣本 35 筆)"
+    },
+    {
+      "date": "2026-12-29",
+      "kol": "陸行之 (Andrew Lu)",
+      "action": "DEMOTE_TO_INVERSE",
+      "reason": "實戰勝率 31.4% (<40%，樣本 35 筆)"
+    },
+    {
+      "date": "2026-12-29",
+      "kol": "林啟超 (國泰世華)",
+      "action": "PROMOTE_TO_ALPHA",
+      "reason": "實戰勝率 100.0% (>=65%，樣本 35 筆)"
+    },
+    {
+      "date": "2026-12-29",
+      "kol": "程正樺 (Tenor Capital)",
+      "action": "DEMOTE_TO_INVERSE",
+      "reason": "實戰勝率 31.4% (<40%，樣本 35 筆)"
     },
     {
       "date": "2026-12-29",
