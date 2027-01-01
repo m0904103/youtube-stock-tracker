@@ -1,193 +1,175 @@
 {
   "engine": "KOL-RSI-ClosedLoop-v1",
-  "updated_at": "2027-01-01 22:21:09",
-  "total_predictions_logged": 528,
-  "added_today": 0,
-  "newly_settled_today": 0,
-  "settled_5d_count": 448,
-  "settled_20d_count": 208,
+  "updated_at": "2027-01-02 04:12:06",
+  "total_predictions_logged": 544,
+  "added_today": 16,
+  "newly_settled_today": 32,
+  "settled_5d_count": 464,
+  "settled_20d_count": 224,
   "auto_promotion_min_samples": 5,
   "kol_scoreboard": {
     "Brent Kochuba (SpotGamma)": {
-      "total_logged": 33,
-      "settled_count": 41,
-      "win_rate_pct": 56.1,
-      "avg_ret_5d_pct": 1.31,
-      "live_brier": 0.399,
+      "total_logged": 34,
+      "settled_count": 43,
+      "win_rate_pct": 55.8,
+      "avg_ret_5d_pct": 1.43,
+      "live_brier": 0.404,
       "tier": "Alpha",
       "latest_stance": "BEARISH",
-      "rsi_badge": "🧬 RSI實戰驗證：勝率 56.1% (41筆結算)"
+      "rsi_badge": "🧬 RSI實戰驗證：勝率 55.8% (43筆結算)"
     },
     "Cem Karsan (Kai Volatility)": {
-      "total_logged": 33,
-      "settled_count": 41,
-      "win_rate_pct": 53.7,
-      "avg_ret_5d_pct": -0.13,
-      "live_brier": 0.423,
+      "total_logged": 34,
+      "settled_count": 43,
+      "win_rate_pct": 53.5,
+      "avg_ret_5d_pct": -0.21,
+      "live_brier": 0.426,
       "tier": "Alpha",
       "latest_stance": "BULLISH",
-      "rsi_badge": "🧬 RSI實戰驗證：勝率 53.7% (41筆結算)"
+      "rsi_badge": "🧬 RSI實戰驗證：勝率 53.5% (43筆結算)"
     },
     "Charlie McElligott (Nomura)": {
-      "total_logged": 33,
-      "settled_count": 41,
-      "win_rate_pct": 22.0,
-      "avg_ret_5d_pct": -0.84,
-      "live_brier": 0.715,
+      "total_logged": 34,
+      "settled_count": 43,
+      "win_rate_pct": 20.9,
+      "avg_ret_5d_pct": -0.89,
+      "live_brier": 0.727,
       "tier": "Inverse",
       "latest_stance": "BEARISH",
-      "rsi_badge": "🔻 RSI自動降級反指標 (實戰勝率 22.0% / 41筆)"
+      "rsi_badge": "🔻 RSI自動降級反指標 (實戰勝率 20.9% / 43筆)"
     },
     "Howard Marks (Oaktree)": {
-      "total_logged": 33,
-      "settled_count": 41,
+      "total_logged": 34,
+      "settled_count": 43,
       "win_rate_pct": 100.0,
-      "avg_ret_5d_pct": -0.03,
+      "avg_ret_5d_pct": -0.02,
       "live_brier": 0.017,
       "tier": "Alpha",
       "latest_stance": "DEFENSIVE",
-      "rsi_badge": "🧬 RSI實戰驗證：勝率 100.0% (41筆結算)"
+      "rsi_badge": "🧬 RSI實戰驗證：勝率 100.0% (43筆結算)"
     },
     "Stanley Druckenmiller": {
-      "total_logged": 33,
-      "settled_count": 41,
+      "total_logged": 34,
+      "settled_count": 43,
       "win_rate_pct": 100.0,
-      "avg_ret_5d_pct": -0.03,
-      "live_brier": 0.016,
+      "avg_ret_5d_pct": -0.02,
+      "live_brier": 0.015,
       "tier": "Alpha",
       "latest_stance": "DEFENSIVE",
-      "rsi_badge": "🧬 RSI實戰驗證：勝率 100.0% (41筆結算)"
+      "rsi_badge": "🧬 RSI實戰驗證：勝率 100.0% (43筆結算)"
     },
     "Dylan Patel (SemiAnalysis)": {
-      "total_logged": 33,
-      "settled_count": 41,
-      "win_rate_pct": 34.1,
-      "avg_ret_5d_pct": -1.08,
-      "live_brier": 0.603,
+      "total_logged": 34,
+      "settled_count": 43,
+      "win_rate_pct": 34.9,
+      "avg_ret_5d_pct": -1.13,
+      "live_brier": 0.599,
       "tier": "Inverse",
       "latest_stance": "DEFENSIVE",
-      "rsi_badge": "🔻 RSI自動降級反指標 (實戰勝率 34.1% / 41筆)"
+      "rsi_badge": "🔻 RSI自動降級反指標 (實戰勝率 34.9% / 43筆)"
     },
     "Tom Lee (Fundstrat)": {
-      "total_logged": 33,
-      "settled_count": 41,
+      "total_logged": 34,
+      "settled_count": 43,
       "win_rate_pct": 48.8,
-      "avg_ret_5d_pct": -0.34,
-      "live_brier": 0.48,
+      "avg_ret_5d_pct": -0.42,
+      "live_brier": 0.481,
       "tier": "Core",
       "latest_stance": "BULLISH",
-      "rsi_badge": "🧬 RSI實戰驗證：勝率 48.8% (41筆結算)"
+      "rsi_badge": "🧬 RSI實戰驗證：勝率 48.8% (43筆結算)"
     },
     "Jim Cramer": {
-      "total_logged": 33,
-      "settled_count": 41,
-      "win_rate_pct": 56.1,
-      "avg_ret_5d_pct": 1.31,
-      "live_brier": 0.436,
+      "total_logged": 34,
+      "settled_count": 43,
+      "win_rate_pct": 55.8,
+      "avg_ret_5d_pct": 1.43,
+      "live_brier": 0.439,
       "tier": "Inverse",
       "latest_stance": "BEARISH",
-      "rsi_badge": "🧬 RSI實戰驗證：勝率 56.1% (41筆結算)"
+      "rsi_badge": "🧬 RSI實戰驗證：勝率 55.8% (43筆結算)"
     },
     "Cathie Wood (ARK Invest)": {
-      "total_logged": 33,
-      "settled_count": 41,
-      "win_rate_pct": 43.9,
+      "total_logged": 34,
+      "settled_count": 43,
+      "win_rate_pct": 44.2,
       "avg_ret_5d_pct": -1.31,
-      "live_brier": 0.541,
+      "live_brier": 0.54,
       "tier": "Inverse",
       "latest_stance": "BULLISH",
-      "rsi_badge": "🧬 RSI實戰驗證：勝率 43.9% (41筆結算)"
+      "rsi_badge": "🧬 RSI實戰驗證：勝率 44.2% (43筆結算)"
     },
     "郭明錤 (Ming-Chi Kuo)": {
-      "total_logged": 33,
-      "settled_count": 41,
-      "win_rate_pct": 65.9,
-      "avg_ret_5d_pct": 1.15,
-      "live_brier": 0.316,
+      "total_logged": 34,
+      "settled_count": 43,
+      "win_rate_pct": 62.8,
+      "avg_ret_5d_pct": 1.02,
+      "live_brier": 0.345,
       "tier": "Core",
       "latest_stance": "BEARISH",
-      "rsi_badge": "🧬 RSI實戰驗證：勝率 65.9% (41筆結算)"
+      "rsi_badge": "🧬 RSI實戰驗證：勝率 62.8% (43筆結算)"
     },
     "陸行之 (Andrew Lu)": {
-      "total_logged": 33,
-      "settled_count": 41,
-      "win_rate_pct": 41.5,
-      "avg_ret_5d_pct": -1.15,
-      "live_brier": 0.542,
+      "total_logged": 34,
+      "settled_count": 43,
+      "win_rate_pct": 44.2,
+      "avg_ret_5d_pct": -1.02,
+      "live_brier": 0.52,
       "tier": "Alpha",
       "latest_stance": "DEFENSIVE",
-      "rsi_badge": "🧬 RSI實戰驗證：勝率 41.5% (41筆結算)"
+      "rsi_badge": "🧬 RSI實戰驗證：勝率 44.2% (43筆結算)"
     },
     "林啟超 (國泰世華)": {
-      "total_logged": 33,
-      "settled_count": 41,
+      "total_logged": 34,
+      "settled_count": 43,
       "win_rate_pct": 100.0,
-      "avg_ret_5d_pct": -0.03,
-      "live_brier": 0.022,
+      "avg_ret_5d_pct": -0.02,
+      "live_brier": 0.021,
       "tier": "Alpha",
       "latest_stance": "DEFENSIVE",
-      "rsi_badge": "🔺 RSI實戰晉升Alpha (勝率 100.0% / 41筆)"
+      "rsi_badge": "🔺 RSI實戰晉升Alpha (勝率 100.0% / 43筆)"
     },
     "財報狗": {
-      "total_logged": 33,
-      "settled_count": 41,
-      "win_rate_pct": 65.9,
-      "avg_ret_5d_pct": 1.15,
-      "live_brier": 0.329,
+      "total_logged": 34,
+      "settled_count": 43,
+      "win_rate_pct": 62.8,
+      "avg_ret_5d_pct": 1.02,
+      "live_brier": 0.357,
       "tier": "Core",
       "latest_stance": "BEARISH",
-      "rsi_badge": "🧬 RSI實戰驗證：勝率 65.9% (41筆結算)"
+      "rsi_badge": "🧬 RSI實戰驗證：勝率 62.8% (43筆結算)"
     },
     "程正樺 (Tenor Capital)": {
-      "total_logged": 33,
-      "settled_count": 41,
-      "win_rate_pct": 41.5,
-      "avg_ret_5d_pct": -1.15,
-      "live_brier": 0.543,
+      "total_logged": 34,
+      "settled_count": 43,
+      "win_rate_pct": 44.2,
+      "avg_ret_5d_pct": -1.02,
+      "live_brier": 0.52,
       "tier": "Alpha",
       "latest_stance": "DEFENSIVE",
-      "rsi_badge": "🧬 RSI實戰驗證：勝率 41.5% (41筆結算)"
+      "rsi_badge": "🧬 RSI實戰驗證：勝率 44.2% (43筆結算)"
     },
     "谷月涵 (QIC 寬量國際)": {
-      "total_logged": 33,
-      "settled_count": 41,
-      "win_rate_pct": 65.9,
-      "avg_ret_5d_pct": 1.36,
-      "live_brier": 0.339,
+      "total_logged": 34,
+      "settled_count": 43,
+      "win_rate_pct": 62.8,
+      "avg_ret_5d_pct": 1.19,
+      "live_brier": 0.367,
       "tier": "Inverse",
       "latest_stance": "BEARISH",
-      "rsi_badge": "🧬 RSI實戰驗證：勝率 65.9% (41筆結算)"
+      "rsi_badge": "🧬 RSI實戰驗證：勝率 62.8% (43筆結算)"
     },
     "郭哲榮": {
-      "total_logged": 33,
-      "settled_count": 41,
-      "win_rate_pct": 34.1,
-      "avg_ret_5d_pct": -1.66,
-      "live_brier": 0.636,
+      "total_logged": 34,
+      "settled_count": 43,
+      "win_rate_pct": 37.2,
+      "avg_ret_5d_pct": -1.49,
+      "live_brier": 0.609,
       "tier": "Inverse",
       "latest_stance": "BULLISH",
-      "rsi_badge": "🧬 RSI實戰驗證：勝率 34.1% (41筆結算)"
+      "rsi_badge": "🧬 RSI實戰驗證：勝率 37.2% (43筆結算)"
     }
   },
   "evolution_log": [
-    {
-      "date": "2026-12-29",
-      "kol": "陸行之 (Andrew Lu)",
-      "action": "DEMOTE_TO_INVERSE",
-      "reason": "實戰勝率 31.4% (<40%，樣本 35 筆)"
-    },
-    {
-      "date": "2026-12-29",
-      "kol": "林啟超 (國泰世華)",
-      "action": "PROMOTE_TO_ALPHA",
-      "reason": "實戰勝率 100.0% (>=65%，樣本 35 筆)"
-    },
-    {
-      "date": "2026-12-29",
-      "kol": "程正樺 (Tenor Capital)",
-      "action": "DEMOTE_TO_INVERSE",
-      "reason": "實戰勝率 31.4% (<40%，樣本 35 筆)"
-    },
     {
       "date": "2026-12-29",
       "kol": "Charlie McElligott (Nomura)",
@@ -529,6 +511,24 @@
       "kol": "林啟超 (國泰世華)",
       "action": "PROMOTE_TO_ALPHA",
       "reason": "實戰勝率 100.0% (>=65%，樣本 41 筆)"
+    },
+    {
+      "date": "2027-01-02",
+      "kol": "Charlie McElligott (Nomura)",
+      "action": "DEMOTE_TO_INVERSE",
+      "reason": "實戰勝率 20.9% (<40%，樣本 43 筆)"
+    },
+    {
+      "date": "2027-01-02",
+      "kol": "Dylan Patel (SemiAnalysis)",
+      "action": "DEMOTE_TO_INVERSE",
+      "reason": "實戰勝率 34.9% (<40%，樣本 43 筆)"
+    },
+    {
+      "date": "2027-01-02",
+      "kol": "林啟超 (國泰世華)",
+      "action": "PROMOTE_TO_ALPHA",
+      "reason": "實戰勝率 100.0% (>=65%，樣本 43 筆)"
     }
   ],
   "records": [
@@ -3872,9 +3872,9 @@
       "ret_5d": -6.96,
       "hit_5d": 0,
       "settled_5d_at": "2026-12-18",
-      "ret_20d": null,
-      "hit_20d": null,
-      "settled_20d_at": null
+      "ret_20d": -5.74,
+      "hit_20d": 0,
+      "settled_20d_at": "2027-01-02"
     },
     {
       "date": "2026-12-13",
@@ -3888,9 +3888,9 @@
       "ret_5d": 1.52,
       "hit_5d": 1,
       "settled_5d_at": "2026-12-18",
-      "ret_20d": null,
-      "hit_20d": null,
-      "settled_20d_at": null
+      "ret_20d": 2.82,
+      "hit_20d": 1,
+      "settled_20d_at": "2027-01-02"
     },
     {
       "date": "2026-12-13",
@@ -3904,9 +3904,9 @@
       "ret_5d": -1.52,
       "hit_5d": 0,
       "settled_5d_at": "2026-12-18",
-      "ret_20d": null,
-      "hit_20d": null,
-      "settled_20d_at": null
+      "ret_20d": -2.82,
+      "hit_20d": 0,
+      "settled_20d_at": "2027-01-02"
     },
     {
       "date": "2026-12-13",
@@ -3920,9 +3920,9 @@
       "ret_5d": 0.04,
       "hit_5d": 1,
       "settled_5d_at": "2026-12-18",
-      "ret_20d": null,
-      "hit_20d": null,
-      "settled_20d_at": null
+      "ret_20d": -0.09,
+      "hit_20d": 1,
+      "settled_20d_at": "2027-01-02"
     },
     {
       "date": "2026-12-13",
@@ -3936,9 +3936,9 @@
       "ret_5d": 0.04,
       "hit_5d": 1,
       "settled_5d_at": "2026-12-18",
-      "ret_20d": null,
-      "hit_20d": null,
-      "settled_20d_at": null
+      "ret_20d": -0.09,
+      "hit_20d": 1,
+      "settled_20d_at": "2027-01-02"
     },
     {
       "date": "2026-12-13",
@@ -3952,9 +3952,9 @@
       "ret_5d": 7.22,
       "hit_5d": 1,
       "settled_5d_at": "2026-12-18",
-      "ret_20d": null,
-      "hit_20d": null,
-      "settled_20d_at": null
+      "ret_20d": 2.45,
+      "hit_20d": 1,
+      "settled_20d_at": "2027-01-02"
     },
     {
       "date": "2026-12-13",
@@ -3968,9 +3968,9 @@
       "ret_5d": 1.29,
       "hit_5d": 1,
       "settled_5d_at": "2026-12-18",
-      "ret_20d": null,
-      "hit_20d": null,
-      "settled_20d_at": null
+      "ret_20d": 2.27,
+      "hit_20d": 1,
+      "settled_20d_at": "2027-01-02"
     },
     {
       "date": "2026-12-13",
@@ -3984,9 +3984,9 @@
       "ret_5d": -6.96,
       "hit_5d": 0,
       "settled_5d_at": "2026-12-18",
-      "ret_20d": null,
-      "hit_20d": null,
-      "settled_20d_at": null
+      "ret_20d": -5.74,
+      "hit_20d": 0,
+      "settled_20d_at": "2027-01-02"
     },
     {
       "date": "2026-12-13",
@@ -4000,9 +4000,9 @@
       "ret_5d": 7.72,
       "hit_5d": 1,
       "settled_5d_at": "2026-12-18",
-      "ret_20d": null,
-      "hit_20d": null,
-      "settled_20d_at": null
+      "ret_20d": 11.39,
+      "hit_20d": 1,
+      "settled_20d_at": "2027-01-02"
     },
     {
       "date": "2026-12-13",
@@ -4016,9 +4016,9 @@
       "ret_5d": -3.98,
       "hit_5d": 0,
       "settled_5d_at": "2026-12-18",
-      "ret_20d": null,
-      "hit_20d": null,
-      "settled_20d_at": null
+      "ret_20d": -6.97,
+      "hit_20d": 0,
+      "settled_20d_at": "2027-01-02"
     },
     {
       "date": "2026-12-13",
@@ -4032,9 +4032,9 @@
       "ret_5d": 3.98,
       "hit_5d": 1,
       "settled_5d_at": "2026-12-18",
-      "ret_20d": null,
-      "hit_20d": null,
-      "settled_20d_at": null
+      "ret_20d": 6.97,
+      "hit_20d": 1,
+      "settled_20d_at": "2027-01-02"
     },
     {
       "date": "2026-12-13",
@@ -4048,9 +4048,9 @@
       "ret_5d": 0.04,
       "hit_5d": 1,
       "settled_5d_at": "2026-12-18",
-      "ret_20d": null,
-      "hit_20d": null,
-      "settled_20d_at": null
+      "ret_20d": -0.09,
+      "hit_20d": 1,
+      "settled_20d_at": "2027-01-02"
     },
     {
       "date": "2026-12-13",
@@ -4064,9 +4064,9 @@
       "ret_5d": -3.98,
       "hit_5d": 0,
       "settled_5d_at": "2026-12-18",
-      "ret_20d": null,
-      "hit_20d": null,
-      "settled_20d_at": null
+      "ret_20d": -6.97,
+      "hit_20d": 0,
+      "settled_20d_at": "2027-01-02"
     },
     {
       "date": "2026-12-13",
@@ -4080,9 +4080,9 @@
       "ret_5d": 3.98,
       "hit_5d": 1,
       "settled_5d_at": "2026-12-18",
-      "ret_20d": null,
-      "hit_20d": null,
-      "settled_20d_at": null
+      "ret_20d": 6.97,
+      "hit_20d": 1,
+      "settled_20d_at": "2027-01-02"
     },
     {
       "date": "2026-12-13",
@@ -4096,9 +4096,9 @@
       "ret_5d": -4.41,
       "hit_5d": 0,
       "settled_5d_at": "2026-12-18",
-      "ret_20d": null,
-      "hit_20d": null,
-      "settled_20d_at": null
+      "ret_20d": -5.51,
+      "hit_20d": 0,
+      "settled_20d_at": "2027-01-02"
     },
     {
       "date": "2026-12-13",
@@ -4112,9 +4112,9 @@
       "ret_5d": 4.11,
       "hit_5d": 1,
       "settled_5d_at": "2026-12-18",
-      "ret_20d": null,
-      "hit_20d": null,
-      "settled_20d_at": null
+      "ret_20d": 5.21,
+      "hit_20d": 1,
+      "settled_20d_at": "2027-01-02"
     },
     {
       "date": "2026-12-14",
@@ -7709,9 +7709,9 @@
       "stance": "BEARISH",
       "entry_price": 141.83,
       "prior_brier": 0.075,
-      "ret_5d": null,
-      "hit_5d": null,
-      "settled_5d_at": null,
+      "ret_5d": 4.92,
+      "hit_5d": 1,
+      "settled_5d_at": "2027-01-02",
       "ret_20d": null,
       "hit_20d": null,
       "settled_20d_at": null
@@ -7725,9 +7725,9 @@
       "stance": "BULLISH",
       "entry_price": 7430.93,
       "prior_brier": 0.088,
-      "ret_5d": null,
-      "hit_5d": null,
-      "settled_5d_at": null,
+      "ret_5d": -2.52,
+      "hit_5d": 0,
+      "settled_5d_at": "2027-01-02",
       "ret_20d": null,
       "hit_20d": null,
       "settled_20d_at": null
@@ -7741,9 +7741,9 @@
       "stance": "DEFENSIVE",
       "entry_price": 7430.93,
       "prior_brier": 0.18,
-      "ret_5d": null,
-      "hit_5d": null,
-      "settled_5d_at": null,
+      "ret_5d": -2.22,
+      "hit_5d": 0,
+      "settled_5d_at": "2027-01-02",
       "ret_20d": null,
       "hit_20d": null,
       "settled_20d_at": null
@@ -7757,9 +7757,9 @@
       "stance": "DEFENSIVE",
       "entry_price": 100.37,
       "prior_brier": 0.16,
-      "ret_5d": null,
-      "hit_5d": null,
-      "settled_5d_at": null,
+      "ret_5d": 0.09,
+      "hit_5d": 1,
+      "settled_5d_at": "2027-01-02",
       "ret_20d": null,
       "hit_20d": null,
       "settled_20d_at": null
@@ -7773,9 +7773,9 @@
       "stance": "DEFENSIVE",
       "entry_price": 100.37,
       "prior_brier": 0.145,
-      "ret_5d": null,
-      "hit_5d": null,
-      "settled_5d_at": null,
+      "ret_5d": 0.09,
+      "hit_5d": 1,
+      "settled_5d_at": "2027-01-02",
       "ret_20d": null,
       "hit_20d": null,
       "settled_20d_at": null
@@ -7789,9 +7789,9 @@
       "stance": "DEFENSIVE",
       "entry_price": 348.11,
       "prior_brier": 0.15,
-      "ret_5d": null,
-      "hit_5d": null,
-      "settled_5d_at": null,
+      "ret_5d": -2.59,
+      "hit_5d": 0,
+      "settled_5d_at": "2027-01-02",
       "ret_20d": null,
       "hit_20d": null,
       "settled_20d_at": null
@@ -7805,9 +7805,9 @@
       "stance": "BULLISH",
       "entry_price": 740.23,
       "prior_brier": 0.22,
-      "ret_5d": null,
-      "hit_5d": null,
-      "settled_5d_at": null,
+      "ret_5d": -2.57,
+      "hit_5d": 0,
+      "settled_5d_at": "2027-01-02",
       "ret_20d": null,
       "hit_20d": null,
       "settled_20d_at": null
@@ -7821,9 +7821,9 @@
       "stance": "BEARISH",
       "entry_price": 141.83,
       "prior_brier": 0.41,
-      "ret_5d": null,
-      "hit_5d": null,
-      "settled_5d_at": null,
+      "ret_5d": 4.92,
+      "hit_5d": 1,
+      "settled_5d_at": "2027-01-02",
       "ret_20d": null,
       "hit_20d": null,
       "settled_20d_at": null
@@ -7837,9 +7837,9 @@
       "stance": "BULLISH",
       "entry_price": 393.52,
       "prior_brier": 0.38,
-      "ret_5d": null,
-      "hit_5d": null,
-      "settled_5d_at": null,
+      "ret_5d": -1.2,
+      "hit_5d": 0,
+      "settled_5d_at": "2027-01-02",
       "ret_20d": null,
       "hit_20d": null,
       "settled_20d_at": null
@@ -7853,9 +7853,9 @@
       "stance": "BEARISH",
       "entry_price": 2095.0,
       "prior_brier": 0.11,
-      "ret_5d": null,
-      "hit_5d": null,
-      "settled_5d_at": null,
+      "ret_5d": -2.63,
+      "hit_5d": 0,
+      "settled_5d_at": "2027-01-02",
       "ret_20d": null,
       "hit_20d": null,
       "settled_20d_at": null
@@ -7869,9 +7869,9 @@
       "stance": "DEFENSIVE",
       "entry_price": 2095.0,
       "prior_brier": 0.19,
-      "ret_5d": null,
-      "hit_5d": null,
-      "settled_5d_at": null,
+      "ret_5d": 2.63,
+      "hit_5d": 1,
+      "settled_5d_at": "2027-01-02",
       "ret_20d": null,
       "hit_20d": null,
       "settled_20d_at": null
@@ -7885,9 +7885,9 @@
       "stance": "DEFENSIVE",
       "entry_price": 100.37,
       "prior_brier": 0.2,
-      "ret_5d": null,
-      "hit_5d": null,
-      "settled_5d_at": null,
+      "ret_5d": 0.09,
+      "hit_5d": 1,
+      "settled_5d_at": "2027-01-02",
       "ret_20d": null,
       "hit_20d": null,
       "settled_20d_at": null
@@ -7901,9 +7901,9 @@
       "stance": "BEARISH",
       "entry_price": 2095.0,
       "prior_brier": 0.23,
-      "ret_5d": null,
-      "hit_5d": null,
-      "settled_5d_at": null,
+      "ret_5d": -2.63,
+      "hit_5d": 0,
+      "settled_5d_at": "2027-01-02",
       "ret_20d": null,
       "hit_20d": null,
       "settled_20d_at": null
@@ -7917,9 +7917,9 @@
       "stance": "DEFENSIVE",
       "entry_price": 2095.0,
       "prior_brier": 0.195,
-      "ret_5d": null,
-      "hit_5d": null,
-      "settled_5d_at": null,
+      "ret_5d": 2.63,
+      "hit_5d": 1,
+      "settled_5d_at": "2027-01-02",
       "ret_20d": null,
       "hit_20d": null,
       "settled_20d_at": null
@@ -7933,9 +7933,9 @@
       "stance": "BEARISH",
       "entry_price": 87.65,
       "prior_brier": 0.32,
-      "ret_5d": null,
-      "hit_5d": null,
-      "settled_5d_at": null,
+      "ret_5d": -3.71,
+      "hit_5d": 0,
+      "settled_5d_at": "2027-01-02",
       "ret_20d": null,
       "hit_20d": null,
       "settled_20d_at": null
@@ -7949,9 +7949,9 @@
       "stance": "BULLISH",
       "entry_price": 87.65,
       "prior_brier": 0.45,
-      "ret_5d": null,
-      "hit_5d": null,
-      "settled_5d_at": null,
+      "ret_5d": 3.41,
+      "hit_5d": 1,
+      "settled_5d_at": "2027-01-02",
       "ret_20d": null,
       "hit_20d": null,
       "settled_20d_at": null
@@ -8966,6 +8966,262 @@
     },
     {
       "date": "2027-01-01",
+      "kol": "郭哲榮",
+      "market": "TW",
+      "ticker": "0050.TW",
+      "raw_ticker": "0050.TW",
+      "stance": "BULLISH",
+      "entry_price": 90.9,
+      "prior_brier": 0.45,
+      "ret_5d": null,
+      "hit_5d": null,
+      "settled_5d_at": null,
+      "ret_20d": null,
+      "hit_20d": null,
+      "settled_20d_at": null
+    },
+    {
+      "date": "2027-01-02",
+      "kol": "Brent Kochuba (SpotGamma)",
+      "market": "US",
+      "ticker": "NVDA",
+      "raw_ticker": "NVDA",
+      "stance": "BEARISH",
+      "entry_price": 134.85,
+      "prior_brier": 0.075,
+      "ret_5d": null,
+      "hit_5d": null,
+      "settled_5d_at": null,
+      "ret_20d": null,
+      "hit_20d": null,
+      "settled_20d_at": null
+    },
+    {
+      "date": "2027-01-02",
+      "kol": "Cem Karsan (Kai Volatility)",
+      "market": "US",
+      "ticker": "^GSPC",
+      "raw_ticker": "%5EGSPC",
+      "stance": "BULLISH",
+      "entry_price": 7265.61,
+      "prior_brier": 0.088,
+      "ret_5d": null,
+      "hit_5d": null,
+      "settled_5d_at": null,
+      "ret_20d": null,
+      "hit_20d": null,
+      "settled_20d_at": null
+    },
+    {
+      "date": "2027-01-02",
+      "kol": "Charlie McElligott (Nomura)",
+      "market": "US",
+      "ticker": "^GSPC",
+      "raw_ticker": "%5EGSPC",
+      "stance": "BEARISH",
+      "entry_price": 7265.61,
+      "prior_brier": 0.18,
+      "ret_5d": null,
+      "hit_5d": null,
+      "settled_5d_at": null,
+      "ret_20d": null,
+      "hit_20d": null,
+      "settled_20d_at": null
+    },
+    {
+      "date": "2027-01-02",
+      "kol": "Howard Marks (Oaktree)",
+      "market": "US",
+      "ticker": "SGOV",
+      "raw_ticker": "SGOV",
+      "stance": "DEFENSIVE",
+      "entry_price": 100.46,
+      "prior_brier": 0.16,
+      "ret_5d": null,
+      "hit_5d": null,
+      "settled_5d_at": null,
+      "ret_20d": null,
+      "hit_20d": null,
+      "settled_20d_at": null
+    },
+    {
+      "date": "2027-01-02",
+      "kol": "Stanley Druckenmiller",
+      "market": "US",
+      "ticker": "SGOV",
+      "raw_ticker": "SGOV",
+      "stance": "DEFENSIVE",
+      "entry_price": 100.46,
+      "prior_brier": 0.145,
+      "ret_5d": null,
+      "hit_5d": null,
+      "settled_5d_at": null,
+      "ret_20d": null,
+      "hit_20d": null,
+      "settled_20d_at": null
+    },
+    {
+      "date": "2027-01-02",
+      "kol": "Dylan Patel (SemiAnalysis)",
+      "market": "US",
+      "ticker": "TSM",
+      "raw_ticker": "TSM",
+      "stance": "DEFENSIVE",
+      "entry_price": 339.09,
+      "prior_brier": 0.15,
+      "ret_5d": null,
+      "hit_5d": null,
+      "settled_5d_at": null,
+      "ret_20d": null,
+      "hit_20d": null,
+      "settled_20d_at": null
+    },
+    {
+      "date": "2027-01-02",
+      "kol": "Tom Lee (Fundstrat)",
+      "market": "US",
+      "ticker": "SPY",
+      "raw_ticker": "SPY",
+      "stance": "BULLISH",
+      "entry_price": 723.41,
+      "prior_brier": 0.22,
+      "ret_5d": null,
+      "hit_5d": null,
+      "settled_5d_at": null,
+      "ret_20d": null,
+      "hit_20d": null,
+      "settled_20d_at": null
+    },
+    {
+      "date": "2027-01-02",
+      "kol": "Jim Cramer",
+      "market": "US",
+      "ticker": "NVDA",
+      "raw_ticker": "NVDA",
+      "stance": "BEARISH",
+      "entry_price": 134.85,
+      "prior_brier": 0.41,
+      "ret_5d": null,
+      "hit_5d": null,
+      "settled_5d_at": null,
+      "ret_20d": null,
+      "hit_20d": null,
+      "settled_20d_at": null
+    },
+    {
+      "date": "2027-01-02",
+      "kol": "Cathie Wood (ARK Invest)",
+      "market": "US",
+      "ticker": "TSLA",
+      "raw_ticker": "TSLA",
+      "stance": "BULLISH",
+      "entry_price": 389.99,
+      "prior_brier": 0.38,
+      "ret_5d": null,
+      "hit_5d": null,
+      "settled_5d_at": null,
+      "ret_20d": null,
+      "hit_20d": null,
+      "settled_20d_at": null
+    },
+    {
+      "date": "2027-01-02",
+      "kol": "郭明錤 (Ming-Chi Kuo)",
+      "market": "TW",
+      "ticker": "2330.TW",
+      "raw_ticker": "2330.TW",
+      "stance": "BEARISH",
+      "entry_price": 2150.0,
+      "prior_brier": 0.11,
+      "ret_5d": null,
+      "hit_5d": null,
+      "settled_5d_at": null,
+      "ret_20d": null,
+      "hit_20d": null,
+      "settled_20d_at": null
+    },
+    {
+      "date": "2027-01-02",
+      "kol": "陸行之 (Andrew Lu)",
+      "market": "TW",
+      "ticker": "2330.TW",
+      "raw_ticker": "2330.TW",
+      "stance": "DEFENSIVE",
+      "entry_price": 2150.0,
+      "prior_brier": 0.19,
+      "ret_5d": null,
+      "hit_5d": null,
+      "settled_5d_at": null,
+      "ret_20d": null,
+      "hit_20d": null,
+      "settled_20d_at": null
+    },
+    {
+      "date": "2027-01-02",
+      "kol": "林啟超 (國泰世華)",
+      "market": "US",
+      "ticker": "SGOV",
+      "raw_ticker": "SGOV",
+      "stance": "DEFENSIVE",
+      "entry_price": 100.46,
+      "prior_brier": 0.2,
+      "ret_5d": null,
+      "hit_5d": null,
+      "settled_5d_at": null,
+      "ret_20d": null,
+      "hit_20d": null,
+      "settled_20d_at": null
+    },
+    {
+      "date": "2027-01-02",
+      "kol": "財報狗",
+      "market": "TW",
+      "ticker": "2330.TW",
+      "raw_ticker": "2330.TW",
+      "stance": "BEARISH",
+      "entry_price": 2150.0,
+      "prior_brier": 0.23,
+      "ret_5d": null,
+      "hit_5d": null,
+      "settled_5d_at": null,
+      "ret_20d": null,
+      "hit_20d": null,
+      "settled_20d_at": null
+    },
+    {
+      "date": "2027-01-02",
+      "kol": "程正樺 (Tenor Capital)",
+      "market": "TW",
+      "ticker": "2330.TW",
+      "raw_ticker": "2330.TW",
+      "stance": "DEFENSIVE",
+      "entry_price": 2150.0,
+      "prior_brier": 0.195,
+      "ret_5d": null,
+      "hit_5d": null,
+      "settled_5d_at": null,
+      "ret_20d": null,
+      "hit_20d": null,
+      "settled_20d_at": null
+    },
+    {
+      "date": "2027-01-02",
+      "kol": "谷月涵 (QIC 寬量國際)",
+      "market": "TW",
+      "ticker": "0050.TW",
+      "raw_ticker": "0050.TW",
+      "stance": "BEARISH",
+      "entry_price": 90.9,
+      "prior_brier": 0.32,
+      "ret_5d": null,
+      "hit_5d": null,
+      "settled_5d_at": null,
+      "ret_20d": null,
+      "hit_20d": null,
+      "settled_20d_at": null
+    },
+    {
+      "date": "2027-01-02",
       "kol": "郭哲榮",
       "market": "TW",
       "ticker": "0050.TW",
