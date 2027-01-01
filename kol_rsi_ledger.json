@@ -1,6 +1,6 @@
 {
   "engine": "KOL-RSI-ClosedLoop-v1",
-  "updated_at": "2027-01-01 15:29:46",
+  "updated_at": "2027-01-01 22:21:09",
   "total_predictions_logged": 528,
   "added_today": 0,
   "newly_settled_today": 0,
@@ -172,24 +172,6 @@
   "evolution_log": [
     {
       "date": "2026-12-29",
-      "kol": "程正樺 (Tenor Capital)",
-      "action": "DEMOTE_TO_INVERSE",
-      "reason": "實戰勝率 31.4% (<40%，樣本 35 筆)"
-    },
-    {
-      "date": "2026-12-29",
-      "kol": "Charlie McElligott (Nomura)",
-      "action": "DEMOTE_TO_INVERSE",
-      "reason": "實戰勝率 25.7% (<40%，樣本 35 筆)"
-    },
-    {
-      "date": "2026-12-29",
-      "kol": "Dylan Patel (SemiAnalysis)",
-      "action": "DEMOTE_TO_INVERSE",
-      "reason": "實戰勝率 31.4% (<40%，樣本 35 筆)"
-    },
-    {
-      "date": "2026-12-29",
       "kol": "陸行之 (Andrew Lu)",
       "action": "DEMOTE_TO_INVERSE",
       "reason": "實戰勝率 31.4% (<40%，樣本 35 筆)"
@@ -475,6 +457,24 @@
       "kol": "程正樺 (Tenor Capital)",
       "action": "DEMOTE_TO_INVERSE",
       "reason": "實戰勝率 38.5% (<40%，樣本 39 筆)"
+    },
+    {
+      "date": "2027-01-01",
+      "kol": "Charlie McElligott (Nomura)",
+      "action": "DEMOTE_TO_INVERSE",
+      "reason": "實戰勝率 22.0% (<40%，樣本 41 筆)"
+    },
+    {
+      "date": "2027-01-01",
+      "kol": "Dylan Patel (SemiAnalysis)",
+      "action": "DEMOTE_TO_INVERSE",
+      "reason": "實戰勝率 34.1% (<40%，樣本 41 筆)"
+    },
+    {
+      "date": "2027-01-01",
+      "kol": "林啟超 (國泰世華)",
+      "action": "PROMOTE_TO_ALPHA",
+      "reason": "實戰勝率 100.0% (>=65%，樣本 41 筆)"
     },
     {
       "date": "2027-01-01",
